@@ -1,0 +1,1366 @@
+policy_id,policy_start_date,age,sex,bmi,children,smoker,region,plan_type,annual_premium
+POL-10259,2022-07-12,51,male,24.42,4,NO,northwest,Premium,7925.46
+POL-10717,2023-07-22,49,female,22.61,1,no,northwest,Basic,5670.41
+POL-10133,2022-04-10,53,female,35.9,2, NO ,southwest,Standard,7552.83
+POL-11074,2023-07-30,54,female,28.88,2, no, NORTHEAST ,Basic,6541.2
+POL-10171,2022-04-27,63,male,41.47,0,no, SOUTHEAST ,Standard,8661.35
+POL-10624,2023-04-02,18,male,33.53,0,YeS,northeast,Premium,19764.04
+POL-10730,2023-12-23,41,female,36.08,1,no,southeast,Standard,4797.46
+POL-10907,2023-03-28,27,male,32.58,3,No,northeast,Basic,3816.97
+POL-11080,2024-07-05,63,male,33.66,3,no,Southeast,Standard,8649.45
+POL-10589,2024-07-06,61,female,35.91,0,no ,northeast,Premium,10231.52
+POL-11279,2022-01-09,39,male,29.92,1,yes,Northeast,Premium,14790.22
+POL-10186,2023-05-04,36,male,41.9,3,yes,northeast,Standard,23608.01
+POL-11020,2022-05-07,21,female,32.68,2,no,northwest ,Premium,15819.68
+POL-10199,2023-01-07,51,female,18.05,0,no ,northwest,Standard,6519.39
+POL-10688,2023-10-13,40,male,41.69,0,no,southeast,Standard,4675.13
+POL-10399,2022-11-04,64,male,25.6,2,no, SOUTHWEST ,Standard,8630.74
+POL-10766,2024-05-05,57,female,31.82,0,  no  ,northwest,Basic,7153.56
+POL-11039,2023-04-24,22,male,28.88,0,no,Northeast,Basic,2789.55
+POL-10156,2023-12-27,44,male,39.52,0,no,northwest,Standard,5047.24
+POL-10307,2022-11-28,28,female,27.5,2,no,southwest,Standard,10898.53
+POL-10187,2022-07-02,26,female,29.92,2,  no  ,southeast,Standard,3449.39
+POL-10852,2024-05-28,61,male,32.3,2,no,northwest,Standard,8917.48
+POL-10401,2024-12-29,51,female,20.6,0,no,Southwest,Basic,5440.15
+POL-11002,2024-03-18,24,male,32.7,0,yes,southwest,Standard,17112.6
+POL-11289,2022-04-22,20,male,39.4,2,yes ,southwest,Basic,19541.58
+POL-10065,2023-03-27,20,female,22.42,0,yes, northwest,Standard,8788.27
+POL-10751,2024-11-19,37,female,26.4,0, yes,southeast,Premium,13263.81
+POL-10919,2022-10-06,61,female,28.2,0,no, southwest,Standard,8175.92
+POL-11146,2023-06-13,52,male,32.78,3,No,NORTHWEST,Premium,8107.48
+POL-11325,2024-08-07,31,male,25.94,1,no,northwest,Basic,3327.36
+POL-10522,2022-06-10,32,female,44.22,0,  no  ,southeast,Basic,3521.64
+POL-10294,2022-12-30,22,female,28.82,0,no,southeast,Basic,2734.98
+POL-10435,2023-04-21,31,male,28.6,1,no,Northwest,Standard,3628.43
+POL-10305,2023-08-18,57,female,38.0,2,no,southwest,Premium,8440.68
+POL-10452,2024-10-10,30,male,24.13,1,no,  northwest  ,Standard,3599.9
+POL-11251,2022-09-23,24,male,29.83,0,yes,northeast,Premium,11985.59
+POL-10180,2023-07-04,41,female,33.16,3,no,northeast,Basic,5578.83
+POL-11218,2024-03-13,29,male,37.29,2,no,southeast,Basic,3178.28
+POL-11331,2023-05-09,57,female,25.74,2,no,southeast,Standard,8343.94
+POL-10009,2022-08-09,37,male,29.83,2,no,northeast,Standard,4892.14
+POL-11118,2023-10-05,25,male,33.33,2,yes,southeast,Standard,18191.75
+POL-10490,2023-10-27,53,male,31.16,1,no,northwest,Standard,6878.78
+POL-10024,2024-10-12,34,female,31.92,1,yes,northeast,Standard,18374.65
+POL-10838,2022-08-06,56,female,28.31,0,no,northeast ,Standard,7051.87
+POL-10702,2023-11-07,50,female,44.74,0,no,NORTHEAST,Basic,5439.19
+POL-10118,2022-06-03,29,female,27.94,1,yes,southeast,Premium,12372.45
+POL-11290,2023-11-13,44,male,34.32,1,no, SOUTHEAST ,Standard,5445.29
+POL-10022,2023-02-11,30,female,32.4,1, no,southwest,Basic,3429.31
+POL-10519,2023-06-06,35,female,31.0,1,no,southwest,Premium,4685.77
+POL-10508,2022-09-29,21,male,23.75,2,  no  ,northwest,Standard,3136.87
+POL-10168,2022-07-03,32,female,33.16,3, NO ,NoRTHWEST,Standard,4629.48
+POL-10433,2024-06-24,42,male,26.9,0,no,southwest ,Basic,4370.99
+POL-10062,2024-03-27,25,male,33.66,4,no,southeast,Basic,3428.41
+POL-10723,2024-07-15,62,male,37.4,0,no,southwest,Premium,9815.14
+POL-10043,2024-02-07,41,male,21.78,1,no,southeast,Standard,4684.77
+POL-11077,2024-02-19,47,female,32.0,1,no,southwest,Standard,6170.04
+POL-10193,2023-10-28,25,male,25.74,0,No,southeast,Standard,2899.74
+POL-10646,2022-12-26,48,male,30.78,3,no,northeast,Basic,6302.38
+POL-11257,2022-09-01,51,female,36.38,3,no,northwest,Basic,6536.61
+POL-10069,2022-03-25,40,female,36.19,0,no, southeast,Basic,4198.02
+POL-11079,2023-04-03,28,male,31.68,0,yes,southeast,Standard,17900.49
+POL-10083,2022-06-26,22,male,37.62,1,yes, SOUTHEAST ,Standard,19534.04
+POL-10941,2024-01-28,18,male,23.21,0,no,  southeast  ,Basic,2205.12
+POL-10257,2024-01-13,56,male,33.63,0,YeS,northwest,Standard,21391.3
+POL-10441,2024-12-02,31,female,32.68,1,,NORTHWEST,Basic,3610.77
+POL-10211,2022-10-14,20,male,33.0,1,no,southwest ,Standard,2939.5
+POL-10713,2024-03-08,43,female,30.68,2,no,northwest,Basic,5257.37
+POL-10061,2024-10-08,43,male,27.36,3,NO, northeast,Standard,6378.07
+POL-10336,2024-06-04,64,male,34.5,0,no,SoUTHWEST,Standard,8742.49
+POL-10886,2024-03-16,32,male,28.93,1,yes,southeast,Basic,10329.78
+POL-10447,2022-12-10,60,male,29.64,0,no,northeast,Basic,7450.43
+POL-10990,2024-05-13,24,female,20.52,0,yes,northeast ,Standard,9012.77
+POL-10285,2023-04-29,52,female,31.2,0,No,Southwest,Basic,5970.87
+POL-10036,2022-03-11,19,male,20.42,0,no,northwest,Basic,2371.36
+POL-11086,2024-07-08,39,female,18.3,5,yes,SoUTHWEST,Standard,11543.77
+POL-10408,2022-06-07,47,female,23.6,1,  no  ,southwest,Standard,5886.88
+POL-11114,2022-11-17,28,female,26.32,3,No,northwest,Basic,3703.25
+POL-10684,2024-11-16,53,male,24.32,0,no,northwest,Basic,6303.18
+POL-10922,2023-09-20,62,female,33.2,0,no,southwest,Basic,7275.41
+POL-10963,2024-07-09,63,female,35.2,1,no,southeast,Premium,9550.29
+POL-10734,2024-04-28,48,female,27.26,1,  no  ,northeast,Premium,6810.62
+POL-10444,2023-06-20,59,female,36.52,1,no,SoUTHEAST,Premium,18130.11
+POL-10369,2022-01-25,44,male,32.02,2,No,northwest,Basic,4839.11
+POL-10894,2024-12-10,47,male,38.94,2,yes,southeast,Premium,25978.38
+POL-10052,2022-08-02,21,female,33.63,2, no,northwest,Standard,3310.55
+POL-10205,2023-05-17,46,male,22.3,0,no,SoUTHWEST,Basic,4673.92
+POL-10129,2023-09-22,32,female,17.76,2,yes,  northwest  ,Standard,17601.58
+POL-11168,2023-03-13,29,female,24.6,2,no,southwest,Basic,3678.61
+POL-10989,2022-09-27,34,male,34.67,0,  no  ,northeast,Standard,3951.82
+POL-11087,2024-05-28,55,male,28.98,0,no,northeast,Standard,7501.26
+POL-10137,2023-10-23,19,male,34.1,0, NO ,southwest,Basic,2271.08
+POL-10659,2022-03-21,48,female,35.91,1,no,northeast,Premium,17452.66
+POL-10248,2023-04-01,24,male,35.86,0, no,southeast,Basic,2663.22
+POL-10151,2024-07-26,35,male,24.13,1,no,northwest ,Basic,3696.63
+POL-10556,2023-07-07,28,male,23.8,2, NO ,southwest,Basic,3411.77
+POL-11038,2022-01-17,45,female,30.5,1, yes,northwest,Basic,19531.22
+POL-11025,2024-06-19,47,female,45.32,1,no,southeast,Standard,5501.44
+POL-11320,2023-03-12,39,female,26.32,2,no,NoRTHWEST,Premium,5954.9
+POL-10976,2022-09-05,29,male,22.9,0,yes,northeast,Basic,8041.39
+POL-11267,2022-03-02,55,female,30.5,0,no,  southwest  ,Basic,6454.07
+POL-10241,2022-06-03,23,female,36.67,2,yes,northeast,Standard,20697.63
+POL-10715,2024-10-05,24,female,22.6,0,no,southwest,Premium,3595.1
+POL-10655,2023-08-30,59,female,35.2,0,no,SoUTHEAST,Premium,8682.85
+POL-10290,2023-06-03,52,male,26.4,3,no,southeast,Standard,14798.46
+POL-10269,2023-11-03,45,male,30.2,1,no,  southwest  ,Basic,4475.95
+POL-10247,2024-04-10,60,female,38.06,0,No,southeast,Premium,9178.84
+POL-11043,2023-04-01,20,male,30.68,0,yes,Northeast,Standard,17149.87
+POL-10163,2023-03-25,54,male,39.6,1,no,southwest ,Standard,6819.0
+POL-11169,2024-12-30,32,male,35.2,2,no,southwest,Basic,3370.09
+POL-10805,2024-03-20,23,male,26.51,0,no,southeast,Standard,2831.17
+POL-10528,2022-06-07,51,female,25.8,1,no,southwest ,Basic,6310.93
+POL-10483,2022-10-02,18,female,31.35,0,no,Southeast,Premium,3017.0
+POL-10474,2023-05-28,47,female,33.34,0,no,northeast,Premium,13606.3
+POL-10029,2023-08-21,23,male,17.39,1,no, northwest,Standard,3273.82
+POL-11129,2023-09-02,34,male,32.8,1,no,southwest,Standard,9055.02
+POL-10415,2022-01-20,19,female,35.15,0,no, northwest,Standard,2688.25
+POL-10515,2024-11-17,39,male,28.3,1,yes,southwest,Basic,10836.17
+POL-10998,2023-01-31,63,female,36.85,0,no,southeast,Premium,9088.87
+POL-11272,2022-04-30,25,female,34.48,0,No,northwest,Basic,2842.96
+POL-10786,2023-10-07,35,female,27.7,3,no,southwest,Basic,4559.42
+POL-10984,2023-12-12,27,female,30.59,1,no,northeast,Standard,10321.25
+POL-11214,2024-08-08,52,female,33.3,2,no,southwest,Standard,6734.9
+POL-10755,2023-09-01,24,male,33.63,4,no,northeast,Standard,10693.67
+POL-10239,2022-12-05,19,male,29.07,0,yes ,northwest,Basic,8674.34
+POL-10831,2022-09-27,63,male,33.1,0,No,southwest ,Standard,7926.79
+POL-11167,2022-01-25,57,male,40.37,0,no,Southeast,Basic,6857.9
+POL-11256,2022-04-03,42,female,37.9,0,no,southwest,Basic,4114.16
+POL-10113,2023-09-01,37,male,30.8,0,no,southwest,Premium,4442.38
+POL-10275,2023-04-04,25,male,27.55,0,no,northwest,Basic,2574.77
+POL-10189,2022-09-19,41,female,32.2,1,No,Southwest,Premium,6104.01
+POL-10648,2023-08-10,40,female,23.37,3,  no  , northeast,Standard,5717.65
+POL-10379,2023-02-21,64,female,30.12,3,No,NORTHWEST,Premium,11621.56
+POL-11119,2024-03-03,33,male,35.75,1,YeS,southeast,Premium,22062.42
+POL-11321,2022-05-06,31,male,31.06,3,no , northwest,Basic,4184.79
+POL-11019,2022-02-15,54,female,35.82,3,no,northwest,Standard,7350.2
+POL-11198,2024-12-12,41,male,33.55,0,no,southeast,Premium,5573.72
+POL-11122,2022-04-03,46,male,38.17,2,no ,southeast,Standard,5982.14
+POL-10106,2024-05-12,20,male,28.02,1,YES,northwest,Basic,8731.66
+POL-10758,2023-02-25,47,female,27.83,0,yes,southeast,Basic,10791.81
+POL-10506,2023-05-13,37,male,30.88,3,no ,northwest,Standard,4754.25
+POL-10960,2023-03-28,48,male,36.67,1,NO,NORTHWEST,Standard,15020.81
+POL-10203,2023-06-27,60,female,24.04,0,no,northwest,Basic,6782.64
+POL-11206,2024-09-17,35,male,17.86,1,no,northwest,Premium,5121.91
+POL-10196,2022-04-07,19,male,30.59,0,no,northwest,Basic,2475.34
+POL-11297,2022-10-16,18,male,26.12,0,no,northeast,Basic,2546.69
+POL-10322,2022-04-29,26,female,29.64,4,no,Northeast,Premium,15873.61
+POL-11093,2024-07-12,23,male,32.7,3,no,  southwest  ,Basic,3004.03
+POL-11192,2022-11-01,41,female,21.76,1, no,northeast,Standard,7924.26
+POL-10833,2023-05-12,28,female,23.84,2,no ,northwest,Premium,4335.43
+POL-10710,2023-05-26,36,female,27.74,0,no,northeast,Standard,4427.37
+POL-11008,2023-07-06,47,male,28.22,3,yes,  northwest  ,Premium,15262.7
+POL-10994,2023-04-18,38,male,28.27,1,no, southeast,Standard,4666.03
+POL-11184,2023-05-07,48,female,27.36,1,no,northeast,Standard,6025.64
+POL-10509,2022-10-22,24,female,25.27,0,no,Northeast,Basic,3093.19
+POL-10698,2023-10-09,41,male,35.75,1, YES ,SOUTHEAST,Standard,21839.87
+POL-10542,2022-03-02,20,female,31.79,2,no,southeast,Standard,3172.8
+POL-10716,2024-05-25,60,male,28.9,0,no,southwest ,Premium,8571.94
+POL-11073,2024-04-09,21,male,31.26,0,no,northwest,Basic,2353.89
+POL-11323,2023-08-26,62,male,38.83,0,no,southeast,Standard,7675.16
+POL-10789,2023-08-20,29,male,22.52,3,NO,northeast,Basic,3919.87
+POL-10299,2022-11-08,31,male,34.39,3,yes, NORTHWEST ,Standard,19825.94
+POL-11332,2024-02-26,23,female,33.4,0,no,SOUTHWEST,Premium,7762.57
+POL-10229,2023-08-23,41,female,31.64,1, no,northeast,Basic,5087.63
+POL-10225,2024-03-01,42,male,24.64,0,yes,southeast,Basic,10300.71
+POL-10633,2023-04-21,29,female,35.53,0,no,southeast,Standard,3251.15
+POL-10968,2022-12-14,44,male,25.36,1,  no  ,northwest,Basic,4872.25
+POL-10021,2023-07-03,60,female,36.01,0,no,northeast,Standard,7990.55
+POL-11302,2023-03-16,62,male,30.88,3,  yes  ,northwest,Standard,24610.84
+POL-10822,2023-12-31,26,male,17.67,0,no,northwest ,Basic,2917.09
+POL-11055,2022-03-25,27,female,21.47,0,no,northwest,Standard,3377.97
+POL-11120,2023-06-25,30,female,19.95,3,no,northwest,Premium,5247.59
+POL-10334,2024-06-28,56,female,28.78,0,no,northeast,Basic,6305.3
+POL-10390,2022-06-17,24,female,30.21,3,no,northwest,Standard,3860.91
+POL-10006,2024-07-30,31,female,25.74,0,no ,southeast,Standard,3395.51
+POL-10465,2022-01-08,19,male,,0,no,Northwest,Standard,2733.88
+POL-11056,2024-12-27,55,male,27.64,0,no,northwest,Standard,6603.86
+POL-10174,2024-03-02,35,female,34.8,1, no,southwest,Standard,4514.82
+POL-10252,2023-06-26,63,female,32.2,2,yes,  southwest  ,Basic,20498.64
+POL-11007,2024-07-20,28,male,29.26,2,no,northeast,Premium,4663.25
+POL-10531,2023-10-19,57,male,42.13,1,yes,southeast,Premium,28370.67
+POL-11284,2024-05-27,18,male,30.03,1,no,southeast,Standard,2563.9
+POL-10197,2023-01-11,39,female,32.8,0,no,southwest,Premium,4927.94
+POL-10695,2022-04-09,27,female,34.8,1,no,southwest,Basic,3182.28
+POL-10990,2024-05-13,24,female,20.52,0,yes,northeast ,Standard,9012.77
+POL-10484,2024-05-23,51,female,39.5,1,no,southwest,Basic,6320.71
+POL-10228,2023-09-27,58,female,41.91,0,no,southeast,Standard,13963.09
+POL-10938,2022-06-12,39,female,24.22,5,no,NORTHWEST,Premium,6776.09
+POL-10377,2024-03-18,39,female,24.89,3,yes,  northeast  ,Standard,11237.84
+POL-10027,2023-03-18,63,female,23.08,0,no,northeast,Standard,8626.84
+POL-10892,2024-02-18,36,female,29.04,4,NO,southeast,Premium,6188.08
+POL-10584,2022-02-26,32,female,23.65,1,No, SOUTHEAST ,Basic,9630.01
+POL-11071,2024-01-10,37,male,37.07,1,yes,southeast,Premium,24506.67
+POL-10851,2024-12-10,37,female,30.78,0,yes,northeast,Standard,19474.44
+POL-10012,2024-12-05,62,female,26.29,0,yes,southeast,Basic,13882.88
+POL-11313,2024-05-04,34,male,42.9,1,no,Southwest,Basic,3471.54
+POL-10406,2023-07-03,52,female,38.38,2,no,northeast,Premium,8249.94
+POL-10375,2024-08-29,20,male,33.33,0,no,southeast,Standard,2364.29
+POL-10312,2024-01-07,19,female,24.7,0,no,  southwest  ,Premium,3027.23
+POL-10991,2023-01-11,26,female,19.8,1,no,southwest,Basic,2936.83
+POL-10764,2024-10-23,27,male,26.03,0,no,northeast,Basic,2787.14
+POL-10060,2024-01-19,34,female,,2,no,northwest,Standard,4676.78
+POL-11006,2024-10-06,29,male,31.73,2,no,northwest,Standard,4092.73
+POL-11164,2023-08-06,18,female,28.22,0,no,northeast,Standard,3078.78
+POL-10462,2022-06-03,42,male,30.0,0, yes,Southwest,Premium,14502.45
+POL-11137,2024-03-05,44,female,25.0,1,no, SOUTHWEST ,Standard,5078.15
+POL-10970,2022-02-09,39,female,34.32,5,no,southeast,Basic,5465.17
+POL-10959,2024-11-30,43,male,34.96,1,yes,northeast,Standard,21644.12
+POL-10601,2023-11-07,18,female,39.16,0,no,southeast,Standard,2473.29
+POL-11156,2023-10-06,36,female,22.14,3,NO,northeast,Standard,4968.19
+POL-10964,2022-08-27,46,male,24.8,3,no,northeast,Standard,6328.86
+POL-10352,2022-02-19,50,female,25.6,0, NO ,southwest,Premium,7548.33
+POL-10841,2022-11-13,21,male,31.1,0, NO ,southwest,Standard,2356.04
+POL-10382,2024-10-23,55,male,30.68,0,YES,NoRTHEAST,Premium,26430.66
+POL-10530,2024-10-06,18,male,25.46,0,no,  northeast  ,Basic,2464.04
+POL-10824,2023-12-14,44,female,29.81,2,no,southeast,Standard,5489.63
+POL-10690,2024-05-07,27,male,31.13,1,yes,southeast,Premium,22371.7
+POL-10721,2022-06-02,51,female,40.66,0,no,northeast,Basic,5544.1
+POL-10691,2024-12-28,21,male,27.36,0,no, northeast,Basic,2339.67
+POL-10164,2023-03-22,32,female,29.8,2,  no  , SOUTHWEST ,Basic,3795.11
+POL-10426,2022-08-07,45,male,24.31,5,no,southeast,Standard,6588.26
+POL-10204,2024-02-06,27,female,36.08,0,yes,southeast,Premium,24372.5
+POL-11064,2024-02-13,36,male,28.6,3,no,northwest,Standard,4560.54
+POL-11030,2023-01-02,37,female,17.29,2,no,Northeast,Premium,5977.21
+POL-10449,2023-07-26,40,female,29.6,0,no,  southwest  ,Standard,4665.08
+POL-10421,2024-10-13,64,male,33.88,0,yes,southeast,Standard,25052.96
+POL-10658,2023-11-25,27,male,33.16,2,NO,NoRTHWEST,Basic,3368.84
+POL-11334,2024-06-03,50,male,30.97,3, NO ,Northwest,Premium,7718.89
+POL-11238,2022-05-16,58,female,28.22,0,No,northwest,Standard,7195.16
+POL-11176,2023-01-07,22,female,27.1,0,no,southwest,Basic,2547.22
+POL-10748,2022-12-11,19,male,21.76,0,no,northwest,Standard,2738.88
+POL-10125,2024-07-26,47,female,33.92,3,no,Northwest,Basic,6235.64
+POL-10165,2023-04-04,37,male,29.64,0,no,northwest,Standard,4049.94
+POL-10404,2024-12-01,49,male,32.3,3,No,northwest,Standard,6925.19
+POL-10909,2023-02-11,63,male,39.8,3,no ,southwest,Premium,9867.35
+POL-10887,2022-02-28,57,male,28.98,0,yes,northeast,Premium,17396.23
+POL-11054,2024-11-16,47,male,29.8,3,yes,southwest,Premium,16291.79
+POL-10177,2024-02-25,38,male,27.84,2,no,NORTHWEST,Premium,5311.04
+POL-10219,2023-05-05,26,female,29.92,1,no,southeast,Basic,2963.97
+POL-10645,2024-04-24,43,male,35.31,2,No,southeast ,Basic,9619.78
+POL-10705,2022-05-22,47,female,,1,no,northwest,Standard,5840.7
+POL-10438,2024-10-13,35,male,28.9,3,no,southwest,Basic,4167.94
+POL-10686,2024-05-27,53,male,26.41,2,no,northeast,Premium,8774.49
+POL-10796,2022-11-20,27,male,28.5,0,yes,northwest,Standard,9845.89
+POL-10376,2022-04-14,23,female,28.31,0,YES,northwest,Basic,8884.58
+POL-10630,2023-02-06,44,female,38.95,0,yes, NORTHWEST ,Premium,25649.94
+POL-10541,2024-02-17,34,female,38.0,3,no,southwest,Basic,4072.0
+POL-10836,2024-05-01,42,male,35.97,2,no,southeast,Standard,5185.21
+POL-10231,2023-05-23,42,female,36.2,1,no,northwest,Standard,5218.35
+POL-10863,2022-05-12,55,female,33.53,2,No,northwest,Basic,6406.97
+POL-10154,2022-11-18,42,female,23.37,0,yes,northeast,Standard,11288.76
+POL-10657,2024-04-19,26,female,42.4,1,no,southwest,Premium,3791.86
+POL-10830,2022-02-01,39,male,21.85,1,No,northwest,Basic,4364.95
+POL-10809,2023-03-05,18,male,30.14,0, NO ,SOUTHEAST,Premium,2719.89
+POL-10221,2022-05-20,34,female,33.7,1,no,southwest,Standard,3914.7
+POL-10706,2023-09-12,33,female,32.9,2,no,southwest,Premium,4835.27
+POL-10425,2023-04-03,48,male,30.2,2,NO,southwest,Basic,5686.27
+POL-10019,2024-07-09,,male,40.3,0,no,southwest,Premium,7788.24
+POL-10355,2024-11-28,18,female,38.28,0,no,southeast,Standard,7968.22
+POL-11270,2022-02-23,45,male,27.5,3,no,SoUTHWEST,Basic,5327.68
+POL-10650,2024-07-19,58,female,32.97,0,no,northeast,Standard,7635.66
+POL-10313,2022-05-11,43,male,35.97,3,yes,southeast,Premium,27021.36
+POL-11089,2023-12-15,52,male,47.74,1,no,southeast,Premium,6911.89
+POL-10778,2022-05-10,45,male,39.8,0,no,northeast,Premium,5901.26
+POL-10493,2024-04-05,18,female,25.08,0,No,northeast,Standard,2853.67
+POL-10047,2023-05-04,18,female,38.66,2,No,northeast ,Basic,3255.12
+POL-10845,2022-01-06,53,male,30.5,0, NO ,northeast,Standard,6561.68
+POL-10284,2023-06-22,55,female,32.4,1,no,northeast,Basic,7261.74
+POL-10108,2023-12-30,26,male,30.88,2,no,northwest,Standard,3376.49
+POL-11003,2023-09-04,24,male,25.8,0,no,southwest,Standard,2857.26
+POL-11191,2023-04-01,31,female,32.78,2,no,northwest,Basic,3666.76
+POL-10005,2023-04-20,32,male,28.88,0, no, northwest,Standard,3531.25
+POL-10765,2023-01-31,45,female,25.18,2,no,northeast,Basic,5814.99
+POL-11028,2022-11-04,23,male,18.72,0,no,northwest,Basic,11799.5
+POL-10973,2023-06-08,22,female,20.24,0,no,  northwest  ,Basic,2874.78
+POL-10251,2022-07-16,18,male,17.29,2,YeS,northeast,Standard,8332.07
+POL-10287,2022-06-26,46,female,48.07,2,no,northeast,Premium,7052.99
+POL-10693,2024-10-17,20,male,32.4,1,  no  ,northwest,Basic,2797.11
+POL-10951,2022-04-13,57,male,18.34,0,No,northeast,Basic,6087.3
+POL-10425,2023-04-03,48,male,30.2,2,NO,southwest,Basic,5686.27
+POL-11175,2022-01-10,29,male,32.11,2,no,NoRTHWEST,Premium,4342.12
+POL-10526,2022-12-07,18,female,33.88,0,NO,southeast,Premium,8664.7
+POL-10653,2022-08-10,48,female,31.13,0,no,southeast,Standard,5521.33
+POL-10409,2024-10-21,38,male,21.12,3,No,southeast,Standard,4679.47
+POL-10318,2024-03-07,54,male,32.78,0,No,northeast,Standard,6550.35
+POL-11085,2022-08-08,62,female,30.5,2,no, NORTHWEST ,Premium,11050.63
+POL-11244,2023-06-21,28,female,33.11,0,no, SOUTHEAST ,Premium,4108.88
+POL-10802,2022-11-27,64,female,35.97,0, NO ,southeast,Premium,9466.79
+POL-11337,2023-12-01,21,female,25.8,0,no ,SOUTHWEST,Premium,2976.75
+POL-10983,2023-08-23,31,male,25.9,3,YeS, SOUTHWEST ,Standard,11210.57
+POL-11125,2024-07-10,23,female,42.75,1,yes,northeast,Premium,26231.02
+POL-10548,2023-10-10,54,female,46.7,2,no,southwest,Standard,7086.26
+POL-10931,2023-08-13,26,male,46.53,1,no,southeast,Basic,2693.37
+POL-10623,2022-06-30,49,female,21.3,1,No,southwest,Standard,5950.52
+POL-10459,2024-07-10,56,male,39.6,0,no,southwest,Standard,7146.61
+POL-10924,2022-06-09,34,male,35.82,0,no,northwest,Premium,4522.08
+POL-10701,2023-07-25,21,female,34.87,0,no,southeast,Basic,2385.17
+POL-11072,2022-08-18,63,male,31.44,0,no,northeast,Basic,7790.27
+POL-11194,2024-02-10,48,female,36.58,0,no, northwest,Premium,7143.38
+POL-10849,2024-06-17,27,female,24.1,0,no ,Southwest,Premium,3972.75
+POL-10799,2022-12-12,58,female,33.1,0,no,southwest,Basic,6463.22
+POL-10035,2024-08-31,28,male,36.4,1,yes,southwest,Premium,31724.82
+POL-10132,2023-08-30,61,female,22.04,0,no , NORTHEAST ,Standard,8688.97
+POL-10611,2024-07-02,47,female,29.37,1,no,southeast,Standard,6243.74
+POL-10936,2024-10-27,59,female,27.5,0,no,southwest ,Basic,7252.89
+POL-10136,2022-11-30,22,female,28.05,0,no,SOUTHEAST,Basic,2660.19
+POL-10016,2024-05-11,19,male,24.6,1,no ,southwest,Standard,2473.24
+POL-10072,2022-07-27,31,male,28.5,5,  no  ,NoRTHEAST,Basic,4412.55
+POL-10842,2023-12-21,59,male,24.7,0,no,northeast,Basic,7241.15
+POL-10986,2023-12-17,44,female,25.8,1,no, SOUTHWEST ,Premium,6087.46
+POL-10028,2024-06-20,55,female,32.78,2,no,northwest,Standard,7197.2
+POL-11328,2022-04-03,51,male,30.03,1,no,Southeast,Basic,5550.29
+POL-10612,2023-05-23,38,female,34.8,2,no,southwest,Basic,4689.39
+POL-11037,2024-09-16,22,male,37.07,2, YES , southeast,Premium,22569.8
+POL-11158,2024-07-20,23,female,23.18,2,  no  ,northwest,Standard,8865.23
+POL-11278,2024-04-27,32,female,29.74,0,no,northwest,Basic,3328.94
+POL-10343,2023-11-13,60,female,27.55,0,no,northeast,Standard,7523.63
+POL-10457,2022-06-12,55,female,30.14,2,no,southeast,Standard,7614.12
+POL-10020,2023-05-09,30,male,35.3,0,yes,Southwest,Premium,23516.62
+POL-11326,2022-07-25,61,male,33.53,0,no,northeast,Standard,7494.09
+POL-11163,2024-07-18,30,male,38.83,1,no,southeast,Premium,12746.57
+POL-11265,2022-09-19,49,female,33.34,2,no,northeast,Premium,7912.93
+POL-10933,2022-10-10,46,male,25.8,5,no,SOUTHWEST,Basic,5514.05
+POL-11160,2023-01-09,32,female,41.1,0,  no  ,Southwest,Premium,3996.36
+POL-10046,2024-11-29,55,male,37.3,0, no,Southwest,Premium,13355.65
+POL-10597,2023-09-27,42,female,29.48,2,No,southeast,Standard,5689.07
+POL-10013,2024-03-17,23,male,34.4,0,no,southwest,Basic,2360.52
+POL-10649,2024-11-18,18,male,28.5,0,no,northeast,Basic,2520.88
+POL-11204,2024-04-14,51,male,32.3,1,  no  ,northeast,Premium,7390.54
+POL-11134,2024-04-16,52,female,18.34,0,no,NORTHWEST,Basic,5749.34
+POL-10637,2022-09-16,19,female,24.51,1,No,northwest,Premium,3772.47
+POL-10615,2024-01-23,20,female,33.0,0,No,southeast,Standard,2901.16
+POL-10579,2024-09-06,52,male,30.2,1,no,southwest,Basic,5770.01
+POL-11211,2023-11-15,36,male,30.88,1,no ,northwest,Standard,4037.98
+POL-10833,2023-05-12,28,female,23.84,2,no ,northwest,Premium,4335.43
+POL-10668,2024-08-01,40,female,32.78,2,YES,northwest,Standard,21277.14
+POL-11069,2023-01-01,63,male,21.66,1,no,northwest,Basic,8328.08
+POL-10993,2022-08-04,50,female,31.6,2,no,SOUTHWEST,Standard,6228.76
+POL-10675,2023-11-13,44,female,43.89,2,yes,southeast,Premium,29133.13
+POL-10620,2022-06-03,55,female,37.1,0,no,SOUTHWEST,Standard,7009.61
+POL-10550,2024-01-17,43,female,46.2,0,yes ,southeast,Premium,25305.29
+POL-11205,2023-12-15,18,female,27.28,3,YeS,southeast,Premium,12519.95
+POL-10289,2023-08-18,59,female,36.76,1,yes,NORTHEAST,Standard,22963.99
+POL-10661,2022-07-13,37,male,46.53,3,no, SOUTHEAST ,Basic,4097.54
+POL-10812,2024-08-21,33,female,42.94,3,no, NORTHWEST ,Basic,4322.25
+POL-10917,2023-08-19,43,female,26.88,0,YeS,northwest ,Premium,14482.0
+POL-10278,2024-05-07,22,female,24.3,0,no, southwest,Standard,2698.25
+POL-10787,2022-02-05,60,male,36.96,0,no,northeast,Basic,7680.95
+POL-10291,2024-06-04,28,female,33.4,0,no,Southwest,Standard,3079.72
+POL-10687,2023-03-22,42,male,26.12,2,no,northeast,Basic,5345.58
+POL-10795,2023-04-18,39,female,31.92,2,no,northwest,Basic,4728.79
+POL-11181,2023-10-29,42,female,41.32,1,no,  northeast  ,Standard,5791.15
+POL-10286,2024-10-24,46,male,26.62,1,no,southeast,Premium,6455.82
+POL-10880,2023-11-22,37,female,29.5,2,no,southwest,Basic,4015.87
+POL-10915,2023-10-11,33,male,24.6,2,no,  northwest  ,Basic,3584.6
+POL-10091,2023-04-22,21,female,39.49,0,no,southeast,Standard,2770.55
+POL-10264,2024-10-10,19,male,36.96,0,yes,northwest,Standard,19581.14
+POL-10054,2023-05-27,36,male,34.43,0, YES ,southeast,Basic,19202.23
+POL-11046,2022-06-18,43,female,24.7,2,Yes,Northwest,Standard,12595.01
+POL-11108,2024-09-21,50,female,26.22,2, no,northwest,Standard,6783.82
+POL-10262,2022-07-06,20,female,26.84,1, YES , SOUTHEAST ,Standard,10358.45
+POL-10349,2022-07-18,36,female,29.92,1,No,southeast,Standard,4638.9
+POL-11233,2024-11-29,54,female,24.6,3,NO,northwest,Basic,6811.64
+POL-10825,2023-11-15,60,male,24.32,0,no,northwest,Premium,8912.91
+POL-10604,2022-05-28,64,female,39.05,3,no,southeast,Standard,10109.85
+POL-10253,2022-07-26,54,male,34.21,2,yes,southeast,Premium,26201.29
+POL-10930,2023-09-26,41,male,34.21,1,no , SOUTHEAST ,Standard,4681.51
+POL-11045,2024-02-17,55,male,35.24,1,no,northeast,Premium,7821.23
+POL-10552,2023-03-08,32,female,28.93,0,no,southeast,Basic,3316.94
+POL-10079,2023-09-11,22,female,39.8,0,no,Northeast,Basic,2703.82
+POL-10779,2022-10-24,35,male,34.32,3,no,southeast,Standard,4791.22
+POL-10082,2023-04-25,45,female,38.28,0,no,northeast,Basic,5223.11
+POL-10194,2023-02-01,56,female,26.6,1, no,northwest,Premium,8186.55
+POL-10084,2024-07-01,48,female,41.23,4,no,northwest,Basic,6244.81
+POL-10416,2024-01-13,43,female,35.64,1,no, SOUTHEAST ,Premium,6384.85
+POL-10563,2023-06-25,27,male,30.5,0,  no  ,southwest,Standard,3234.77
+POL-11127,2024-07-25,55,male,29.9,0,no,southwest,Standard,6212.85
+POL-11318,2023-10-09,18,male,53.13,0,no ,southeast,Basic,2158.04
+POL-11291,2022-09-14,38,female,19.95,2, no,northeast,Standard,5221.75
+POL-10227,2024-06-05,28,male,38.06,0,  no  ,southeast,Premium,3810.45
+POL-11216,2022-05-06,18,male,39.14,0,no,northeast,Standard,8319.4
+POL-11253,2022-03-23,20,male,27.3,0,yes,SoUTHWEST,Standard,8890.38
+POL-11212,2024-05-07,39,male,34.1,2,no,southeast,Standard,12650.0
+POL-11141,2024-08-23,50,male,37.07,1,no ,southeast,Basic,5716.03
+POL-10913,2023-02-17,59,female,26.7,3,no,northwest,Standard,8994.56
+POL-11170,2024-10-02,37,female,34.1,1,no,northwest,Standard,5011.91
+POL-10237,2023-12-28,18,female,26.73,0, no,southeast,Standard,2474.42
+POL-10986,2023-12-17,44,female,25.8,1,no, SOUTHWEST ,Premium,6087.46
+POL-10233,2022-01-22,19,female,,0,no,southwest,Basic,2380.48
+POL-10123,2023-12-19,20,female,28.98,0,no,Northwest,Basic,2398.08
+POL-10486,2022-09-12,31,female,31.06,0,no,Northeast,Standard,3607.33
+POL-10925,2022-09-30,43,male,23.2,0,no,SOUTHWEST,Basic,4118.1
+POL-11009,2024-03-14,25,male,24.98,2,no,Northeast,Standard,13389.04
+POL-10167,2022-12-19,20,female,37.0,5,No,southwest,Standard,3889.24
+POL-10212,2024-02-25,40,male,30.88,4,no,NORTHWEST,Basic,5514.76
+POL-11226,2024-11-28,33,female,39.82,1,no,southeast,Basic,3702.54
+POL-10840,2024-09-25,59,female,31.35,0,no,northwest,Basic,6770.13
+POL-10948,2022-05-27,37,male,34.2,1,yes,northeast,Basic,18541.31
+POL-10866,2024-02-05,40,male,29.9,2,no,southwest,Basic,4128.14
+POL-10594,2024-12-09,21,female,21.85,1,yes, NORTHEAST ,Standard,9042.05
+POL-10220,2024-09-16,24,female,23.21,0,no,southeast,Standard,14293.78
+POL-11299,2023-08-05,33,male,27.46,2,  no  ,  northwest  ,Standard,4012.24
+POL-10934,2023-12-13,45,female,35.3,0, no,SOUTHWEST,Standard,5741.88
+POL-10055,2023-06-30,40,female,28.69,3,No,northwest,Premium,6274.67
+POL-11053,2023-07-04,49,male,29.83,1, NO ,northeast,Basic,5425.06
+POL-10980,2023-09-13,36,female,29.92,0,no,southeast,Premium,4433.57
+POL-10617,2022-10-01,56,female,28.6,0,no,NoRTHEAST,Premium,9092.93
+POL-11227,2022-04-28,38,male,16.82,2,NO,northeast,Basic,4201.39
+POL-10769,2022-06-03,64,female,39.7,0,no, SOUTHWEST ,Standard,8471.54
+POL-10038,2024-06-26,26,male,20.8,0,no,  southwest  ,Standard,3128.68
+POL-10357,2022-06-16,46,male,43.89,3,no,southeast,Basic,5822.83
+POL-10110,2024-02-12,63,male,35.09,0,yes,southeast,Premium,26988.26
+POL-10733,2024-10-07,24,female,30.1,3, no,southwest,Basic,3491.05
+POL-10590,2024-07-13,38,female,30.69,1,no,southeast,Standard,4361.66
+POL-11157,2022-05-12,19,male,44.88,0,yes,southeast,Basic,19426.04
+POL-11121,2022-01-16,23,female,31.4,0,yes,southwest,Basic,15407.2
+POL-11183,2024-01-28,25,female,30.3,0,NO,southwest,Premium,3404.08
+POL-11186,2022-12-04,45,male,23.56,2,no,northeast,Standard,5980.53
+POL-10464,2023-04-05,56,male,25.94,0,no,NoRTHEAST,Basic,6388.05
+POL-10939,2023-05-21,18,male,26.18,2,No,southeast,Basic,2581.13
+POL-10397,2022-02-19,43,female,34.4,3,no,southwest,Premium,7199.61
+POL-11150,2024-07-22,42,male,34.1,0,no,southwest,Standard,4349.13
+POL-10413,2022-11-03,26,female,17.2,2,yes,NoRTHEAST,Premium,10743.27
+POL-10296,2023-07-25,18,male,22.99,0,no,northeast,Premium,2997.26
+POL-10155,2023-04-22,40,female,25.46,1,no,northeast,Standard,5001.82
+POL-10918,2024-05-09,45,male,22.9,0,yes,northeast,Standard,17321.49
+POL-10198,2022-05-10,45,female,28.6,2,No,southeast,Premium,6579.81
+POL-11240,2022-02-14,25,female,42.13,1,NO,southeast,Standard,3271.55
+POL-10545,2024-06-29,54,male,30.21,0, NO ,northwest,Standard,6710.35
+POL-10144,2023-03-24,29,male,29.74,2,no,northwest,Premium,12395.44
+POL-10067,2024-09-19,61,female,39.1,2,no,southwest,Standard,9123.84
+POL-11035,2022-03-14,61,male,38.38,0,no,northwest,Standard,8560.2
+POL-10105,2024-05-23,34,female,27.5,1,no,southwest,Standard,4224.2
+POL-10975,2022-06-12,26,male,35.42,0,no,southeast,Basic,2530.28
+POL-11084,2023-09-02,32,male,31.5,1, no,southwest,Premium,4579.32
+POL-10696,2022-10-05,26,female,40.18,0,no, NORTHWEST ,Standard,3276.73
+POL-10546,2022-02-28,49,male,25.84,2,YES,northwest,Standard,13531.69
+POL-10056,2022-02-18,58,male,36.96,2,yes, northwest,Basic,22152.88
+POL-10872,2022-08-10,26,female,29.48,1,no,southeast,Standard,3444.26
+POL-10749,2022-12-10,47,female,36.0,1,NO,southwest,Standard,6188.52
+POL-10956,2023-11-01,31,male,39.49,1,no,southeast,Basic,3083.88
+POL-11117,2024-12-27,41,male,29.64,5,no ,northeast,Standard,6181.1
+POL-10663,2022-02-08,32,female,31.54,1, no,northeast,Standard,4248.94
+POL-11268,2023-02-13,24,male,31.06,0,yes,northeast,Standard,18837.71
+POL-11066,2023-03-02,,female,25.3,1,no,SoUTHWEST,Premium,6260.18
+POL-10001,2022-04-08,19,female,27.9,0,yes,southwest,Standard,9336.85
+POL-11065,2024-04-05,29,female,25.6,4,No, southwest,Basic,4389.6
+POL-10076,2023-06-06,57,male,34.01,0,no,northwest,Standard,7460.07
+POL-10396,2024-08-16,46,male,19.86,0,no,NoRTHWEST,Basic,5068.79
+POL-10160,2024-05-09,50,female,27.83,3,NO,southeast,Premium,13788.86
+POL-11314,2024-07-24,19,female,34.7,2,yes,southwest,Premium,20432.75
+POL-10044,2023-01-24,37,female,30.8,2,no,southeast,Standard,5207.51
+POL-11015,2023-07-24,38,female,27.6,0,NO,southwest,Basic,4098.67
+POL-11208,2024-02-29,36,male,33.4,2,yes,SOUTHWEST,Standard,19094.48
+POL-11144,2024-07-14,39,male,32.34,2,no,southeast,Standard,4455.53
+POL-10157,2022-05-19,48,male,24.42,0,yes ,southeast,Basic,10659.34
+POL-10524,2024-06-22,38,female,37.73,0,no,southeast,Premium,5146.55
+POL-10188,2023-02-22,30,female,30.9,3,NO,Southwest,Standard,4424.52
+POL-10575,2022-01-08,57,female,34.3,2,no,  northeast  ,Basic,7727.24
+POL-10642,2024-10-01,42,male,28.31,3,yes,northwest,Standard,17999.8
+POL-10321,2022-12-18,34,male,25.27,1,no , NORTHWEST ,Standard,3949.06
+POL-10078,2022-09-06,21,male,35.53,0, NO ,southeast,Basic,2345.86
+POL-10162,2023-12-30,18,female,36.85,0,yes,southeast,Premium,21417.72
+POL-10073,2023-05-23,53,female,28.1,3,no,southwest,Basic,6190.3
+POL-10053,2023-02-03,48,male,28.0,1,yes,southwest,Standard,12172.26
+POL-11285,2023-02-23,61,male,36.3,1, yes,southwest,Premium,29232.96
+POL-11338,2022-11-21,61,female,29.07,0,yes,northwest,Standard,15795.42
+POL-11202,2023-06-08,46,male,40.38,2,No,northwest,Basic,5055.8
+POL-10271,2022-11-20,18,male,29.37,1,no,southeast,Basic,2255.53
+POL-10625,2023-10-25,59,male,28.78,0,  no  ,northwest,Standard,7618.03
+POL-11201,2024-08-21,37,male,24.32,2, no,northwest,Standard,4441.18
+POL-11013,2022-09-27,61,female,33.33,4,no,southeast,Premium,21317.23
+POL-10689,2023-05-03,47,female,24.1,1,no ,southwest,Standard,13624.06
+POL-10982,2024-02-09,34,male,21.38,0,no,  northeast  ,Basic,3370.45
+POL-10634,2023-02-20,40,male,22.7,2,no,NoRTHEAST,Standard,5424.94
+POL-10263,2022-11-25,52,male,24.32,3,yes,northeast,Standard,14549.38
+POL-11209,2022-11-09,37,female,25.56,1,yes,northeast,Standard,12000.32
+POL-10090,2024-07-01,55,female,26.98,0, NO ,northwest,Basic,5935.02
+POL-10063,2023-02-06,64,male,,1,NO,northwest ,Basic,14662.63
+POL-10728,2022-04-07,29,female,21.76,1,yes,northeast,Standard,9438.43
+POL-10762,2023-08-30,23,male,35.2,1,no, southwest,Premium,3589.96
+POL-10538,2022-05-07,46,female,30.2,2,no ,southwest,Standard,6062.64
+POL-10244,2023-12-14,40,male,35.3,3,no,southwest,Premium,6075.45
+POL-11247,2024-07-31,45,female,25.7,3,no,southwest,Basic,5542.18
+POL-11011,2022-10-22,48,female,22.8,0,No,southwest,Standard,5392.13
+POL-10059,2024-03-25,53,female,22.88,1, yes,southeast,Basic,12464.27
+POL-11236,2023-01-15,26,male,31.06,0,no,NORTHWEST,Standard,3303.41
+POL-11151,2023-02-10,18,female,30.3,0,no,northeast,Standard,2655.19
+POL-10632,2022-12-25,24,male,29.3,0, NO , SOUTHWEST ,Basic,2602.27
+POL-10522,2022-06-10,32,female,44.22,0,  no  ,southeast,Basic,3521.64
+POL-10732,2023-04-04,53,male,21.4,1,no,southwest,Standard,6850.71
+POL-10835,2024-07-25,36,male,33.82,1,no , NORTHWEST ,Basic,3900.79
+POL-10608,2023-07-18,59,female,23.66,0,yes,northwest,Standard,13608.56
+POL-10340,2024-11-10,46,female,27.72,1,no,southeast,Standard,6085.31
+POL-10361,2024-07-15,48,female,32.3,2,no,northeast,Standard,6534.5
+POL-10561,2023-08-12,46,female,19.95,2,  no  ,northwest ,Basic,5233.82
+POL-10638,2022-11-22,35,female,38.1,2,no,northeast,Premium,15294.11
+POL-10527,2024-10-09,19,female,30.59,2,no,northwest,Standard,12315.96
+POL-11107,2022-09-25,49,female,29.92,0,no,northwest,Standard,6267.37
+POL-10126,2023-09-12,26,female,28.78,0,no,northeast,Basic,3324.56
+POL-10414,2022-05-25,25,male,23.9,5,no,southwest,Premium,4580.86
+POL-10405,2023-07-02,31,male,20.4,0,no,southwest,Premium,4163.47
+POL-10640,2024-11-05,56,male,33.66,4,no,southeast,Basic,7478.83
+POL-11152,2023-07-08,58,female,36.48,0,no,northwest,Premium,9411.56
+POL-11213,2023-05-20,18,male,21.47,0,no,northeast,Standard,2546.24
+POL-10341,2023-11-27,24,female,27.6,0,no, southwest,Standard,11483.59
+POL-11228,2024-12-15,42,male,37.18,2,no,SoUTHEAST,Standard,4956.4
+POL-11259,2023-08-16,55,male,37.72,3,no,northwest,Premium,17853.03
+POL-11000,2023-07-16,36,female,26.88,0,no, NORTHWEST ,Basic,3951.79
+POL-11281,2024-03-21,48,female,33.33,0,NO,southeast,Premium,6558.69
+POL-10947,2024-12-02,42,male,35.8,2,no,southwest,Basic,5024.89
+POL-10783,2022-05-15,51,male,35.97,1,no ,southeast,Standard,6189.76
+POL-10443,2022-05-25,18,male,43.01,0,no,southeast,Basic,2145.39
+POL-10366,2023-07-23,49,female,30.78,1,no,northeast,Basic,5662.35
+POL-10897,2023-07-13,43,female,20.05,2,yes,northeast,Standard,12202.01
+POL-10045,2022-03-16,38,male,37.05,1,no,northeast,Premium,5005.99
+POL-10599,2023-11-20,43,male,32.6,2,no,SoUTHWEST,Premium,5825.98
+POL-10040,2023-11-24,60,male,39.9,0,yes,southwest,Standard,24703.64
+POL-10306,2022-06-03,29,male,33.34,2,no,  northwest  ,Standard,10926.93
+POL-10431,2022-04-03,19,male,33.1,0,no,southwest,Standard,13218.5
+POL-10428,2024-05-31,18,female,29.16,0,  no  ,Northeast,Basic,4934.85
+POL-10121,2023-04-27,44,male,37.1,2,no,southwest,Standard,5363.51
+POL-10961,2022-06-18,19,female,39.62,1,no,NoRTHWEST,Basic,2702.42
+POL-10458,2023-11-26,57,female,30.5,0,no,northwest,Standard,7150.39
+POL-10495,2022-11-14,21,male,25.7,4, yes,southwest,Basic,9645.39
+POL-10857,2022-09-26,48,female,33.11,0,YES,southeast,Standard,20108.27
+POL-10505,2022-10-28,38,female,28.93,1,No,SOUTHEAST,Standard,4607.78
+POL-11050,2022-05-12,49,male,30.9,0,yes,southwest,Premium,24450.25
+POL-10148,2022-09-14,51,female,37.73,1, NO ,SoUTHEAST,Premium,7645.7
+POL-10293,2024-11-11,25,male,45.54,2,YES, SOUTHEAST ,Standard,22822.21
+POL-10178,2022-06-26,54,male,29.2,1,No,southwest,Standard,6838.15
+POL-10744,2022-10-24,31,female,26.62,0,no,southeast,Standard,3445.37
+POL-11250,2024-12-07,32,male,33.63,1, YES ,NORTHEAST,Premium,21373.52
+POL-11214,2024-08-08,52,female,33.3,2,no,southwest,Standard,6734.9
+POL-11041,2024-02-13,35,female,28.02,0,yes,northwest,Standard,11775.27
+POL-10865,2024-07-16,51,male,25.4,0,No,southwest,Standard,5974.91
+POL-11329,2024-01-10,23,female,24.22,2,no,northeast,Standard,12251.47
+POL-11270,2022-02-23,45,male,27.5,3,no,SoUTHWEST,Basic,5327.68
+POL-10987,2023-11-07,43,male,30.12,3,no,northwest,Basic,5294.29
+POL-11199,2024-05-29,40,male,29.36,1,no,northwest,Basic,4323.64
+POL-11296,2023-07-19,20,male,22.0,1,no,Southwest,Standard,2635.98
+POL-10935,2023-05-01,32,male,37.18,2, NO ,southeast,Standard,3863.7
+POL-10222,2023-05-15,53,female,33.25,0, no,northeast,Standard,6364.06
+POL-10703,2022-07-03,53,male,41.47,0,no,SOUTHEAST,Premium,7483.55
+POL-10276,2023-06-13,47,female,26.6,2,no,northeast,Basic,5667.41
+POL-11244,2023-06-21,28,female,33.11,0,no, SOUTHEAST ,Premium,4108.88
+POL-10740,2024-09-11,29,male,35.5,2, yes, southwest,Premium,25427.25
+POL-10800,2023-04-30,33,male,24.8,0,yes, northeast,Standard,10109.42
+POL-10567,2022-09-07,38,female,40.56,1,no, NORTHWEST ,Basic,4602.03
+POL-11105,2022-12-02,37,male,29.8,0,No,SoUTHWEST,Premium,12819.56
+POL-10461,2024-03-03,49,female,36.63,3,No,southeast,Premium,7917.22
+POL-10480,2022-04-30,23,male,32.56,0,no,southeast,Standard,2792.32
+POL-10572,2023-04-02,18,female,37.29,1,no,southeast,Premium,3096.0
+POL-10662,2024-03-16,57,female,23.98,1,no,southeast,Premium,14491.66
+POL-10374,2023-02-14,26,male,32.9,2,yes,southwest,Premium,23212.22
+POL-11301,2024-04-12,45,male,30.36,0,yes,southeast,Standard,29426.95
+POL-11200,2023-11-11,31,female,25.8,2,no,SOUTHWEST,Standard,3837.58
+POL-11295,2024-11-09,58,male,25.18,0, NO ,northeast,Basic,6578.25
+POL-11229,2022-06-18,56,male,34.43,0,no,southeast,Standard,6480.43
+POL-10738,2023-01-01,26,male,23.7,2,no,  southwest  ,Premium,3904.26
+POL-10455,2023-10-17,32,male,46.53,2,  no  ,SOUTHEAST,Basic,3748.93
+POL-10816,2024-07-06,20,female,31.46,0,no,southeast,Standard,2508.66
+POL-10950,2022-11-01,25,male,29.7,3,Yes,southwest,Premium,12355.86
+POL-10339,2022-08-11,50,male,32.3,1,yes,northeast,Standard,20400.36
+POL-10559,2024-05-18,35,female,34.1,3,yes,  northwest  ,Standard,20642.96
+POL-10580,2022-04-22,25,female,23.46,0, no,northeast ,Premium,3738.21
+POL-10009,2022-08-09,37,male,29.83,2,no,northeast,Standard,4892.14
+POL-10272,2022-01-25,50,male,34.2,2,yes,southwest ,Standard,23661.11
+POL-11082,2024-12-20,32,male,27.84,1, NO ,Northwest,Standard,3967.61
+POL-11261,2022-10-19,32,female,20.52,0,NO,northeast,Basic,3734.12
+POL-10869,2023-05-05,61,male,23.66,0,no,northeast,Standard,7735.07
+POL-10099,2023-11-29,56,male,19.95,0,  yes  ,northeast,Basic,11682.67
+POL-10737,2024-03-11,37,female,38.39,0,yes,southeast,Standard,22099.42
+POL-10139,2023-01-16,54,female,31.9,3,No,SoUTHEAST,Standard,15939.25
+POL-10185,2023-06-28,44,male,30.69,2,no,southeast,Premium,6402.51
+POL-11078,2022-07-01,21,male,26.03,0,no,northeast,Standard,2926.37
+POL-10329,2022-06-04,64,female,33.8,1,yes,southwest ,Basic,23002.74
+POL-10368,2022-12-13,42,female,24.98,2,no,  northwest  ,Basic,4973.61
+POL-10944,2023-06-04,19,male,22.61,0,no,northwest,Standard,2438.57
+POL-10874,2022-05-17,43,male,,1,no,southwest ,Basic,4331.06
+POL-10985,2023-10-06,20,male,30.12,5,no,NORTHEAST,Basic,3936.09
+POL-10049,2024-01-13,60,female,24.53,0,No,southeast,Basic,7053.24
+POL-10210,2024-05-03,40,male,41.23,1,No,northeast,Standard,4665.74
+POL-10629,2023-07-08,58,male,38.0,0,no,southwest,Basic,6455.48
+POL-10127,2022-03-28,19,female,28.3,0,yes,southwest,Standard,10684.49
+POL-10326,2022-09-10,40,male,34.1,1,no,NoRTHEAST,Premium,6012.02
+POL-10722,2024-10-17,53,male,36.6,3,no,southwest,Premium,8146.74
+POL-10511,2024-12-26,56,male,32.11,1,no,northeast,Basic,6408.57
+POL-10790,2022-01-14,62,female,29.92,0,no,SoUTHEAST,Premium,9691.45
+POL-10473,2023-04-19,19,female,29.8,0,No,southwest,Standard,2824.76
+POL-10881,2022-04-05,22,male,34.8,3,no,Southwest,Basic,3326.84
+POL-10223,2024-02-11,32,male,30.8,3,no,Southwest,Premium,5092.19
+POL-11088,2024-12-21,57,male,31.54,0,NO,northwest,Basic,6488.58
+POL-11180,2022-01-28,31,male,29.81,0,yes,  southeast  ,Standard,11490.92
+POL-11049,2024-01-03,25,female,22.52,1, NO ,northwest,Standard,3522.68
+POL-10761,2022-07-12,22,female,34.58,2,no,NORTHEAST,Basic,3408.96
+POL-10819,2023-12-31,47,female,26.12,1,yes,northeast,Standard,13531.15
+POL-10351,2023-08-08,57,female,23.18,0, no,northwest,Standard,7479.48
+POL-10169,2023-01-02,19,female,31.82,1,NO, NORTHWEST ,Premium,3608.63
+POL-11061,2024-04-24,24,male,32.01,0,no, SOUTHEAST ,Basic,2350.04
+POL-11304,2024-09-08,43,male,27.8,0,yes,SoUTHWEST,Premium,24543.55
+POL-11144,2024-07-14,39,male,32.34,2,no,southeast,Standard,4455.53
+POL-10520,2023-10-14,31,male,30.88,0,no, northeast,Basic,3503.96
+POL-10119,2022-09-27,49,female,27.17,0,no,southeast,Basic,5237.74
+POL-10652,2023-12-17,53,female,39.6,1,no,southeast,Standard,6444.59
+POL-11134,2024-04-16,52,female,18.34,0,no,NORTHWEST,Basic,5749.34
+POL-10003,2023-12-19,28,male,33.0,3,no,southeast,Standard,4053.84
+POL-11091,2023-07-06,47,male,36.19,0,yes,southeast,Premium,24634.98
+POL-11207,2023-07-19,59,female,34.8,2,no,SoUTHWEST,Premium,22768.62
+POL-11111,2023-11-24,54,female,32.3,1,no,northeast,Standard,7529.12
+POL-11171,2023-11-21,18,male,27.36,1,Yes,northeast,Standard,9828.26
+POL-10166,2024-06-11,47,male,28.22,4,  no  ,northeast,Standard,6798.31
+POL-10895,2024-04-01,62,male,32.11,0,no,northeast,Premium,10211.47
+POL-10736,2024-01-06,49,female,34.77,1,no ,Northwest,Basic,5460.69
+POL-11277,2023-12-22,22,female,30.4,0,no,northeast,Premium,3350.9
+POL-10997,2023-07-31,39,female,34.1,3,no,southwest,Premium,6407.36
+POL-10195,2024-11-17,18,male,34.43,0,no,  southeast  ,Standard,2510.04
+POL-10602,2024-05-03,51,male,31.64,0,No, NORTHWEST ,Premium,7323.66
+POL-10273,2022-06-16,41,male,37.05,2,no,northwest,Standard,5413.08
+POL-10500,2023-04-12,62,female,39.2,0,  no  ,southwest,Premium,10175.67
+POL-10864,2024-04-26,36,female,19.86,0,no,northeast,Standard,4505.76
+POL-11258,2023-09-01,54,female,27.64,1, no,northwest,Standard,7040.33
+POL-10471,2024-03-20,27,male,32.67,0,No,southeast,Standard,2851.3
+POL-10827,2024-01-17,56,male,31.79,2,yes,SoUTHEAST,Premium,27626.45
+POL-10468,2023-10-16,56,female,33.82,2, NO ,northwest,Standard,7702.92
+POL-11031,2023-06-19,,female,23.66,1,yes,northwest,Standard,11238.42
+POL-10273,2022-06-16,41,male,37.05,2,no,northwest,Standard,5413.08
+POL-10518,2022-03-14,45,male,30.5,2,no,northwest,Basic,5601.17
+POL-10371,2023-01-03,61,female,21.09,0,no,northwest ,Basic,7536.46
+POL-11016,2024-07-06,59,male,25.46,0,no,northwest,Basic,6829.73
+POL-11248,2023-05-25,33,male,29.4,4,no,southwest,Standard,4359.84
+POL-11135,2023-11-04,28,male,33.82,0,no,NORTHWEST,Standard,10655.0
+POL-10873,2022-05-05,42,male,24.86,0,no,southeast,Basic,3862.54
+POL-10011,2023-08-01,25,male,26.22,0,no,northeast,Basic,2586.29
+POL-10614,2023-02-27,34,female,19.0,3,no,northeast,Basic,4811.35
+POL-11017,2023-02-25,19,female,24.6,1,no,northwest,Basic,2821.97
+POL-10774,2024-02-26,19,female,28.88,0,yes,northwest,Basic,8718.15
+POL-10676,2024-03-06,45,male,21.38,0,No,northwest,Premium,5721.17
+POL-10202,2024-09-22,48,female,32.23,1,no,southeast,Standard,5724.99
+POL-11311,2023-07-29,42,male,26.32,1,no,northwest ,Basic,4324.21
+POL-10792,2023-05-13,19,male,27.6,0,no, SOUTHWEST ,Standard,2470.11
+POL-10928,2022-11-27,57,female,20.1,1,no,southwest ,Basic,6999.96
+POL-11264,2024-06-20,43,female,29.9,1,NO,southwest,Standard,5713.56
+POL-10472,2024-05-31,18,female,30.12,0,NO,northeast,Basic,2519.8
+POL-11269,2024-11-10,20,female,33.3,0,no,southwest,Standard,2840.93
+POL-11300,2022-02-02,19,female,25.74,1,no,northwest,Standard,2883.81
+POL-10230,2022-07-13,47,male,25.46,2,No,northeast,Basic,5279.28
+POL-11021,2022-03-03,51,male,37.0,0,no,SoUTHWEST,Basic,5732.96
+POL-11293,2023-05-02,21,male,23.21,0,  no  , southeast,Basic,2102.3
+POL-11022,2022-03-20,22,female,31.02,3,yes, SOUTHEAST ,Premium,22074.66
+POL-10184,2024-02-03,44,female,26.41,0,no,northwest,Premium,5785.94
+POL-10161,2024-12-27,42,female,26.6,0,yes,northwest ,Standard,11904.68
+POL-10149,2024-06-19,53,female,37.43,1,no,northwest,Standard,7463.8
+POL-10214,2023-05-08,34,female,26.73,1,no,,Premium,4719.57
+POL-10697,2024-03-02,53,female,32.3,2,no,northeast,Standard,16599.47
+POL-10246,2022-04-03,54,male,30.02,0,no,northwest,Premium,15279.04
+POL-10724,2022-05-12,19,male,35.4,0,no,southwest,Basic,1993.4
+POL-10554,2022-12-15,52,female,31.73,2,,northwest,Premium,8400.83
+POL-11060,2022-12-07,32,male,33.82,1,  no  ,northwest,Basic,3496.64
+POL-10533,2022-06-20,59,male,29.7,2,no,southeast,Standard,8016.89
+POL-10981,2023-10-09,54,male,25.46,1,no, northeast,Premium,16281.81
+POL-10207,2024-04-17,59,male,26.4,0,no, southeast,Premium,8528.18
+POL-10277,2023-05-27,19,male,20.62,2,no,northwest ,Basic,2923.51
+POL-10200,2024-11-20,64,female,39.33,0,no,northeast,Basic,8338.58
+POL-10726,2022-05-09,30,female,39.05,3,YeS, SOUTHEAST ,Premium,24881.92
+POL-11307,2022-10-07,29,female,21.85,0,yes,NORTHEAST,Basic,8741.97
+POL-11265,2022-09-19,49,female,33.34,2,no,northeast,Premium,7912.93
+POL-11140,2023-08-15,19,female,32.49,0,yes,northwest,Standard,20245.27
+POL-10094,2023-03-01,35,male,34.77,2,no,northwest,Basic,4256.83
+POL-10808,2022-05-02,19,female,36.58,0,no,northwest,Basic,2351.19
+POL-10327,2022-09-17,27,female,23.21,1,no,southeast,Basic,2976.08
+POL-10820,2024-12-31,33,female,35.53,0,yes,  northwest  ,Premium,32000.0
+POL-10583,2022-04-27,39,male,45.43,2,No,southeast,Basic,4297.71
+POL-10879,2023-08-24,41,male,28.8,1,no,southwest,Standard,4601.14
+POL-10051,2024-04-12,18,female,35.62,0,no ,northeast,Premium,3277.32
+POL-10058,2022-06-19,18,male,31.68,2,yes,Southeast,Standard,18042.4
+POL-10784,2022-05-14,50,female,27.6,1,yes,  southwest  ,Premium,16443.78
+POL-10999,2024-11-20,33,female,36.29,3,no,northeast,Basic,4645.76
+POL-10085,2023-11-22,37,female,34.8,2, yes,southwest,Standard,22101.91
+POL-10891,2022-04-20,64,female,26.88,0,yes,northwest,Premium,17395.91
+POL-10885,2024-06-10,25,male,26.7,4,no,northwest,Basic,4014.3
+POL-10482,2024-06-28,49,male,37.51,2,no,southeast ,Basic,5288.46
+POL-11032,2022-07-09,55,female,35.2,0, yes,southeast,Premium,25248.77
+POL-11048,2023-10-21,22,male,52.58,1,yes,southeast,Standard,23585.37
+POL-11263,2023-05-03,41,female,28.05,1,no,SOUTHEAST,Standard,4758.98
+POL-11231,2024-06-19,52,male,34.48,3,yes,NORTHWEST,Basic,26600.95
+POL-10606,2023-08-11,51,female,34.1,0,no, SOUTHEAST ,Basic,5624.05
+POL-10942,2023-03-19,50,female,46.09,1, no,southeast,Basic,6166.15
+POL-10143,2022-10-31,34,male,25.3,2,Yes, SOUTHEAST ,Basic,9177.32
+POL-10331,2023-08-23,61,female,36.38,1,yes,  northeast  ,Standard,24564.87
+POL-11113,2022-07-31,48,female,25.85,3,yes,southeast,Premium,14857.49
+POL-10398,2022-08-04,21,male,31.02,0,no,  southeast  ,Standard,10239.09
+POL-11282,2024-03-21,47,female,27.64,2,yes, NORTHWEST ,Premium,14589.88
+POL-10503,2024-11-21,51,male,23.21,1,yes,southeast,Premium,14660.8
+POL-10372,2023-12-27,57,female,22.23,0,No,,Basic,6417.24
+POL-10023,2022-07-20,18,male,34.1,0, no,southeast,Premium,2737.99
+POL-10141,2024-12-13,34,male,22.42,2,no,northeast,Premium,18540.27
+POL-10592,2024-09-16,47,male,19.57,1,no,northwest,Basic,5633.4
+POL-10547,2023-04-16,28,male,35.44,0,no,  northeast  ,Standard,3611.62
+POL-10791,2022-04-15,39,female,41.8,0,NO,southeast,Basic,3970.64
+POL-10240,2023-11-19,44,male,38.06,1,no,southeast,Basic,4530.52
+POL-11241,2023-07-11,52,male,41.8,2,yes,  southeast  ,Premium,29523.37
+POL-10068,2023-02-11,40,male,26.32,1,no,northwest,Basic,4303.04
+POL-10093,2024-07-11,59,male,29.83,3,YeS,,Standard,15607.16
+POL-10877,2023-08-15,49,female,27.1,1,no,southwest,Standard,13955.0
+POL-10759,2022-05-21,30,male,37.43,3,no,northeast,Basic,4247.41
+POL-10565,2024-09-01,18,female,32.12,2,no,southeast,Standard,3173.58
+POL-11266,2022-02-10,64,male,23.76,0,yes, SOUTHEAST ,Premium,17317.24
+POL-10890,2022-10-24,57,male,33.63,1,NO,northwest,Standard,8105.62
+POL-11027,2022-03-27,19,male,26.03,1, YES ,northwest,Standard,9277.7
+POL-10358,2024-09-04,47,male,29.83,3,no ,northwest,Premium,7575.52
+POL-10359,2022-04-10,23,male,41.91,0,no,southeast,Basic,2485.23
+POL-10489,2024-04-18,44,female,38.06,0,yes,southeast,Basic,22818.93
+POL-10087,2022-04-17,57,female,31.16,0,Yes,northwest,Standard,21677.71
+POL-10529,2024-09-30,46,male,39.42,1,no,northeast,Standard,5884.1
+POL-10470,2024-10-19,18,female,,1,no,southeast,Basic,2424.03
+POL-11103,2024-10-04,29,male,38.94,1,no,SoUTHEAST,Standard,3709.03
+POL-10683,2024-11-18,39,male,35.3,2,yes ,southwest,Premium,24250.51
+POL-10666,2024-02-01,43,male,38.06,2,yes,southeast,Premium,25148.8
+POL-10899,2022-03-18,18,female,40.26,0, no,southeast,Basic,2381.51
+POL-10442,2022-11-26,33,female,33.5,0,YES,southwest,Standard,19858.29
+POL-10279,2022-03-13,59,male,31.79,2,no,SOUTHEAST,Premium,8608.01
+POL-10557,2024-03-17,46,male,33.44,1,no, NORTHEAST ,Premium,6688.38
+POL-10564,2022-07-18,50,male,44.77,1,no,southeast,Basic,5104.69
+POL-10131,2023-09-12,59,female,26.5,0,no,northeast,Standard,8299.93
+POL-10644,2023-06-12,23,female,34.96,3,no,NORTHWEST,Standard,4255.14
+POL-10429,2022-01-28,21,female,16.82,1,no,northeast,Standard,3563.15
+POL-10631,2024-03-18,53,male,36.1,1,no,southwest,Standard,6332.29
+POL-10173,2024-04-25,18,male,15.96,0,no,northeast,Standard,2809.94
+POL-10741,2024-06-14,45,male,24.04,2,no,northeast,Standard,5632.85
+POL-11101,2023-06-10,33,female,19.1,2,yes,northeast ,Premium,11595.97
+POL-10096,2022-11-13,28,female,37.62,1,no,  southeast  ,Premium,4353.1
+POL-10319,2024-10-25,44,female,27.64,0,no , northwest,Basic,5201.25
+POL-11026,2022-03-02,21,female,34.6,0,NO,southwest,Standard,2660.62
+POL-10134,2023-09-05,19,male,25.56,0,No,northwest,Premium,3159.19
+POL-10501,2022-05-05,29,male,34.4,0,yes,southwest,Basic,18464.22
+POL-10945,2022-05-22,62,male,39.93,0,no,southeast,Standard,8387.35
+POL-10270,2023-10-10,49,male,25.84,1,no,northeast,Premium,7258.61
+POL-10478,2022-01-20,25,male,35.62,0,no,northwest,Standard,3168.89
+POL-10243,2022-04-14,55,female,26.8,1,No,southwest,Premium,20947.05
+POL-11305,2023-11-01,42,male,24.6,2,yes,,Standard,12843.68
+POL-11185,2023-04-06,23,female,28.49,1,yes, SOUTHEAST ,Premium,11264.58
+POL-10454,2022-01-28,20,male,29.74,0,no,NORTHWEST,Standard,2807.48
+POL-10571,2024-11-05,31,female,29.1,0,no,southwest ,Basic,3431.25
+POL-10707,2022-01-09,51,female,38.06,0,yes,SoUTHEAST,Basic,19601.17
+POL-10100,2022-06-03,38,male,19.3,0, YES ,Southwest,Basic,8743.47
+POL-10621,2023-04-21,30,male,,1,No,southwest,Standard,3466.92
+POL-10920,2023-11-29,35,female,34.21,1,no, SOUTHEAST ,Basic,4000.34
+POL-10469,2022-07-18,28,female,24.32,1,no,NoRTHEAST,Standard,12045.01
+POL-10729,2023-06-20,18,female,40.28,0,no,northeast,Premium,3273.05
+POL-10514,2024-06-13,19,male,30.4,0,no,southwest,Basic,2046.18
+POL-10226,2022-12-02,55,male,33.88,3,No,southeast,Premium,8122.64
+POL-10814,2022-11-08,28,male,22.52,2,no, NORTHEAST ,Standard,3792.58
+POL-10843,2024-09-23,23,female,32.78,2,yes , southeast,Standard,18712.77
+POL-10643,2024-07-25,61,male,33.92,0,no,  northeast  ,Premium,9842.18
+POL-10834,2022-06-06,58,male,34.39,0,no,northwest,Standard,7778.53
+POL-10777,2023-04-10,40,male,32.3,2,no,NoRTHWEST,Standard,5031.09
+POL-11044,2023-02-12,28,female,25.8,0,  no  , southwest,Premium,4051.09
+POL-10025,2024-05-06,37,male,28.02,2,no, northwest,Basic,4310.5
+POL-10598,2024-05-04,34,female,33.25,1,No,northeast,Basic,3734.41
+POL-10670,2022-05-25,40,female,29.81,1, NO ,  southeast  ,Premium,5632.91
+POL-10451,2024-11-18,39,male,29.6,4,no, SOUTHWEST ,Premium,5820.09
+POL-10810,2024-12-28,25,male,25.84,1,no,northeast,Standard,3270.79
+POL-10871,2023-05-15,50,male,36.2,0,no,Southwest,Basic,5190.5
+POL-10039,2022-10-31,35,male,36.67,1,yes,northeast,Premium,22266.15
+POL-10218,2022-04-16,27,male,23.1,0,no,southeast,Basic,2864.62
+POL-11112,2022-09-13,38,male,38.39,3,yes,southeast,Standard,21130.55
+POL-11149,2024-01-26,55,male,21.5,1,no ,southwest,Standard,6792.23
+POL-10190,2022-11-27,29,female,32.11,2,no,northwest,Basic,3487.44
+POL-10423,2024-04-19,40,male,32.78,1,yes,northeast,Premium,24641.7
+POL-10971,2022-11-24,50,female,28.16,3,no,southeast,Standard,7170.36
+POL-11155,2022-12-01,48,female,27.93,4,no, NORTHWEST ,Standard,7613.86
+POL-10450,2022-11-10,35,male,38.6,1,no,southwest,Basic,3739.81
+POL-10333,2022-12-06,61,female,31.16,0,no, NORTHWEST ,Standard,7677.48
+POL-10292,2022-10-20,29,male,29.64,1,no,northeast,Standard,10619.64
+POL-10050,2024-05-03,36,male,35.2,1,YeS,southeast,Premium,25230.13
+POL-10017,2023-07-17,52,female,30.78,1,no,northeast,Standard,6701.51
+POL-10235,2023-06-25,39,male,24.51,2,no ,northwest,Standard,4667.93
+POL-10794,2024-06-23,53,male,20.9,0,yes,SoUTHEAST,Basic,11635.67
+POL-10553,2024-06-26,62,male,21.4,0,no,SOUTHWEST,Basic,6675.87
+POL-10574,2022-02-23,62,female,36.86,1,no,northeast,Standard,15690.07
+POL-10402,2024-05-02,47,male,47.52,1,no,SoUTHEAST,Premium,6354.42
+POL-10861,2024-11-27,37,female,47.6,2,yes,southwest,Standard,24152.51
+POL-10031,2023-05-09,22,male,35.6,0,Yes,southwest,Standard,17437.86
+POL-10460,2022-04-27,40,female,33.0,3,no,southeast,Standard,5775.18
+POL-11034,2022-12-11,18,male,21.56,0,yes,northeast,Standard,8237.34
+POL-10540,2022-01-24,53,male,31.35,0,no,southeast ,Standard,16048.38
+POL-10610,2024-07-28,30,male,37.8,2,yes,southwest,Premium,22582.61
+POL-10699,2022-02-24,56,male,33.72,0,no,northwest,Basic,6329.58
+POL-10152,2022-11-05,48,male,29.7,0,no,southeast,Basic,4916.67
+POL-10437,2023-09-14,22,male,31.73,0,no,northeast,Standard,2900.49
+POL-10467,2022-07-01,60,female,28.7,1,no,southwest,Standard,8173.6
+POL-10364,2024-09-06,21,female,26.4,1,no,southwest,Standard,3028.52
+POL-11303,2024-02-06,25,female,20.8,1,no,southwest ,Premium,3577.93
+POL-10383,2024-11-04,55,male,33.0,0,no,southeast,Basic,9871.65
+POL-10282,2023-06-18,54,male,40.56,3,  yes  ,northeast,Standard,23897.81
+POL-10856,2024-07-19,20,female,29.6,0,no,southwest,Standard,2621.42
+POL-11252,2023-03-28,19,male,19.8,0,No,southwest,Standard,2420.99
+POL-11255,2023-12-14,34,female,27.72,0, NO ,southeast,Basic,3638.03
+POL-10407,2023-04-21,33,female,24.31,0,no,southeast,Basic,3448.5
+POL-10745,2024-05-21,50,male,26.41,0, NO , NORTHWEST ,Premium,7191.46
+POL-10387,2022-03-16,58,female,39.05,0,no,southeast,Standard,6904.9
+POL-10153,2024-10-02,32,female,37.15,3,no, NORTHEAST ,Standard,4486.13
+POL-10709,2023-06-06,31,female,30.5,3,no,northeast,Premium,5206.16
+POL-10981,2023-10-09,54,male,25.46,1,no, northeast,Premium,16281.81
+POL-10543,2022-08-02,63,female,36.3,0,no,southeast,Premium,9414.79
+POL-10232,2024-07-27,59,female,27.83,3,NO,southeast,Standard,8341.13
+POL-11047,2022-09-20,43,female,25.08,0,no,northeast,Standard,5556.6
+POL-11004,2024-08-29,48,male,29.6,0,no,southwest ,Premium,13333.29
+POL-11104,2022-06-15,58,male,36.08,0,no,  southeast  ,Standard,7024.32
+POL-10456,2023-09-01,59,male,37.4,0,no, SOUTHWEST ,Standard,11458.94
+POL-10804,2024-10-03,18,female,42.24,0,yes,  southeast  ,Basic,17040.38
+POL-10613,2024-05-09,18,female,33.16,0,no,northeast,Basic,2739.33
+POL-10660,2022-11-12,57,female,28.78,4, no,northeast,Standard,9259.97
+POL-10979,2023-01-20,45,female,39.99,3,no,northeast,Standard,6190.91
+POL-11159,2023-02-26,20,female,30.59,0,NO,northeast,Standard,3071.59
+POL-10996,2023-11-18,39,female,23.28,3,no, northeast,Premium,6214.06
+POL-10821,2022-01-27,45,male,33.7,1,no,southwest,Standard,5133.28
+POL-11260,2024-05-29,52,female,23.18,0,no,northeast,Basic,5725.4
+POL-10813,2024-01-21,54,male,21.01,2,no,SoUTHEAST,Basic,6809.9
+POL-10311,2023-12-31,50,male,26.6,0,no,Southwest,Basic,5490.6
+POL-11083,2024-11-15,38,male,19.95,1,no,northwest,Basic,4428.01
+POL-10544,2022-07-11,54,female,47.41,0,  yes  ,southeast,Premium,32000.0
+POL-10354,2023-04-22,33,male,35.24,0,no,northeast,Premium,9389.34
+POL-10708,2023-09-20,49,male,28.69,3,No,northwest,Standard,7115.01
+POL-11315,2024-09-16,30,female,23.66,3,yes,NORTHWEST,Basic,9624.2
+POL-10859,2024-01-04,25,female,32.23,1,no,southeast ,Standard,9910.11
+POL-10498,2023-02-15,45,male,28.7,2,No,southwest,Standard,5451.89
+POL-10607,2022-12-21,27,female,25.18,0,NO,northeast,Basic,3295.18
+POL-10862,2024-10-13,38,female,28.0,3,no,southwest,Basic,5033.81
+POL-10549,2023-07-20,25,female,28.6,0, NO ,northeast,Standard,3445.63
+POL-10114,2023-05-18,21,female,35.72,0,no,northwest,Standard,2847.4
+POL-11131,2023-03-22,39,female,23.87,5,no,SOUTHEAST,Standard,5499.76
+POL-10921,2024-08-14,62,female,25.0,0,no,southwest,Basic,7535.69
+POL-11220,2023-04-28,38,female,30.21,3, no,northwest,Premium,6407.14
+POL-10896,2023-11-02,61,female,44.0,0,no ,southwest,Premium,8760.37
+POL-10434,2022-05-24,60,female,30.5,0,no,southwest,Premium,9766.61
+POL-10297,2024-07-20,19,male,27.7,0,YES,southwest,Standard,9601.48
+POL-10932,2024-02-06,39,female,32.5,1,no,Southwest,Premium,5288.26
+POL-10585,2023-03-19,19,male,20.7,0,no,southwest ,Standard,2547.3
+POL-10267,2023-05-05,40,male,19.8,1,yes,southeast,Basic,9536.97
+POL-11322,2022-10-29,62,male,,0,yes,  northeast  ,Basic,13774.03
+POL-11280,2024-08-06,25,female,26.79,2,no,NoRTHWEST,Basic,3500.2
+POL-11178,2022-07-29,40,female,27.4,1,no,southwest,Basic,4113.38
+POL-10850,2023-10-27,55,male,32.78,0,,NORTHWEST,Basic,6359.48
+POL-10391,2024-03-29,48,male,35.62,4,no,northeast,Standard,6608.23
+POL-10955,2024-05-10,34,male,27.84,1,yes,northwest,Basic,11035.69
+POL-10927,2023-08-17,19,female,23.4,2,no,southwest,Standard,3393.96
+POL-10768,2023-06-10,42,female,29.0,1,no , SOUTHWEST ,Basic,4855.57
+POL-10130,2023-11-27,38,male,34.7,2,no,southwest,Standard,4579.54
+POL-10445,2023-07-12,56,male,26.7,1,yes,northwest,Premium,17063.1
+POL-10847,2022-06-21,51,female,34.2,1,no, southwest,Basic,5716.31
+POL-10641,2024-01-06,33,male,42.4,5,no,southwest,Premium,6024.6
+POL-10400,2022-12-07,18,female,38.17,0,no,southeast,Basic,2345.67
+POL-10883,2023-05-07,21,female,22.14,0,no,northeast,Basic,2573.68
+POL-11024,2024-07-11,18,male,23.32,1,no,SoUTHEAST,Basic,2468.59
+POL-11161,2023-10-01,43,female,34.58,1,no, NORTHWEST ,Standard,5234.56
+POL-11324,2024-08-29,42,female,40.37,2,YES,southeast,Standard,24495.5
+POL-10304,2024-09-09,28,female,33.0,2,no,southeast,Basic,3776.09
+POL-10731,2024-03-09,35,male,24.42,3,yes,southeast,Standard,11146.34
+POL-10665,2023-10-17,64,female,22.99,0,yes,southeast,Premium,16851.56
+POL-10694,2024-11-02,24,male,23.66,0,no,northwest,Standard,3017.89
+POL-10780,2024-07-21,53,male,28.88,0,No,Northwest,Standard,6732.95
+POL-10274,2024-11-16,50,male,27.46,1,no,NoRTHEAST,Basic,5701.12
+POL-11067,2024-10-11,48,male,37.29,2,NO,southeast,Standard,6328.06
+POL-10453,2023-07-02,24,male,23.4,0,no,southwest,Basic,2481.71
+POL-10558,2024-08-17,34,male,34.21,0,no,southeast,Standard,3750.24
+POL-10182,2022-06-16,18,female,38.28,0,  no  ,southeast,Basic,2236.95
+POL-11036,2024-03-24,54,female,23.0,3,NO,southwest,Standard,7927.48
+POL-10102,2022-08-08,30,male,25.46,0,no,northeast,Basic,3113.68
+POL-10569,2023-12-06,49,female,31.9,5,No,southwest,Standard,7486.33
+POL-10714,2024-04-17,20,male,40.47,0,no,northeast,Standard,2757.95
+POL-10146,2024-07-24,29,female,38.83,3,no,southeast,Basic,4005.72
+POL-11306,2024-01-07,24,female,27.72,0,no,southeast,Basic,2704.5
+POL-10811,2022-02-18,46,female,30.8,3,no,southwest,Standard,6416.96
+POL-10654,2024-05-31,45,female,36.3,2,No,southeast ,Basic,5593.02
+POL-10837,2024-06-04,36,male,31.5,0,no,southwest,Standard,3753.64
+POL-10138,2022-02-03,22,male,25.18,0,No,northwest,Standard,2696.67
+POL-11275,2024-04-15,26,male,27.06,0,yes,southeast,Basic,8312.41
+POL-10477,2024-07-17,24,male,28.5,0,Yes,Northeast,Standard,18187.78
+POL-10128,2024-04-18,52,female,37.4,0,No,southwest,Basic,5786.02
+POL-11310,2024-07-23,41,male,32.2,2,no,southwest,Standard,5294.25
+POL-10042,2024-04-10,31,female,36.63,2,  no  ,southeast,Premium,4530.84
+POL-10900,2023-11-07,19,female,22.52,0,No,northwest,Standard,3027.17
+POL-10335,2023-05-20,43,female,35.72,2,no,northeast,Basic,9208.63
+POL-10846,2022-01-06,60,female,32.45,0,yes,Southeast,Premium,28271.65
+POL-11215,2022-03-23,27,female,31.26,1,no,northwest,Standard,3883.49
+POL-10725,2024-05-11,50,female,27.08,1,no, NORTHEAST ,Basic,5793.11
+POL-10532,2022-07-01,62,female,31.73,0,NO,northeast,Standard,7874.54
+POL-10923,2023-05-05,38,male,31.0,1,no,southwest,Basic,4116.9
+POL-10362,2024-09-03,35,male,30.5,1,no,southwest,Standard,3993.41
+POL-11298,2024-01-13,28,female,26.51,2,no,southeast,Standard,4019.29
+POL-10288,2023-09-19,63,female,26.22,0,no ,northwest,Premium,9619.97
+POL-10965,2024-11-06,52,male,36.76,2,no ,northwest,Premium,17082.32
+POL-10763,2024-11-06,33,male,27.1,1,yes,SOUTHWEST,Standard,11799.04
+POL-11197,2024-02-21,19,female,30.02,0,yes, northwest,Premium,20944.72
+POL-11177,2022-12-13,52,female,24.13,1,yes,northwest,Premium,14459.69
+POL-10158,2023-09-03,18,male,25.18,0,yes,northeast,Standard,9810.18
+POL-11336,2024-12-30,18,female,36.85,0, no,southeast,Basic,2196.77
+POL-10605,2024-06-24,19,female,28.31,0,yes,northwest,Standard,10705.38
+POL-10570,2023-09-19,48,male,40.56,2,yes,northwest,Standard,24484.12
+POL-10639,2024-05-18,39,male,26.41,0,yes,northeast,Standard,12172.12
+POL-10685,2022-07-05,33,female,18.5,1,no,SoUTHWEST,Basic,3609.06
+POL-11076,2022-06-29,32,female,29.59,1,no,southeast,Standard,4091.87
+POL-11235,2023-11-30,45,female,27.83,2,no,southeast,Basic,5352.19
+POL-10743,2023-11-27,53,male,34.1,0,yes,northeast,Premium,24007.46
+POL-10775,2024-07-16,41,male,34.2,2,No,northwest ,Basic,4455.15
+POL-10393,2023-02-07,48,male,31.44,1,no,northeast,Standard,6156.7
+POL-11286,2022-02-23,47,female,24.32,0,No,northeast,Premium,6866.88
+POL-10889,2022-01-18,22,male,39.5,0,no,southwest,Standard,2435.93
+POL-10807,2023-08-21,40,female,41.42,1,no,northwest ,Standard,14330.19
+POL-10328,2022-02-11,45,male,36.48,2,yes,northwest ,Premium,25379.65
+POL-10750,2022-06-22,28,male,30.88,0,no,Northwest,Premium,3982.94
+POL-11245,2024-08-17,18,male,33.33,0,  no  ,southeast,Standard,2365.14
+POL-10739,2024-03-20,23,male,31.73,3, yes,northeast,Basic,18034.28
+POL-10109,2023-06-01,29,male,27.94,0, NO ,southeast,Basic,3054.2
+POL-10101,2024-07-01,41,female,31.6,0,No,southwest,Standard,5145.4
+POL-10350,2022-06-30,19,male,27.84,0,no,northwest,Basic,2322.5
+POL-10517,2024-08-24,20,male,35.31,1,no,SOUTHEAST,Premium,17724.51
+POL-11053,2023-07-04,49,male,29.83,1, NO ,northeast,Basic,5425.06
+POL-10539,2023-08-16,46,female,28.05,1, no,SOUTHEAST,Standard,5637.11
+POL-10172,2022-04-09,49,male,30.3,0,no,southwest,Basic,4926.86
+POL-10210,2024-05-03,40,male,41.23,1,No,northeast,Standard,4665.74
+POL-10860,2024-05-27,57,male,28.1,0,no,southwest,Basic,6265.98
+POL-10911,2024-04-24,22,male,28.31,1,no,northwest,Premium,3726.73
+POL-10034,2023-08-31,63,male,28.31,0,no,northwest ,Basic,7308.09
+POL-11287,2024-09-21,28,female,17.29,0,no,northeast,Premium,4124.84
+POL-10075,2024-01-23,44,male,27.4,2,no,southwest,Basic,4720.16
+POL-11102,2023-05-30,53,male,28.6,3,  no  ,southwest,Standard,6840.63
+POL-10255,2023-12-26,50,male,31.82,0,yes,northeast,Standard,23203.0
+POL-10525,2022-12-16,42,male,26.07,1,yes,  southeast  ,Premium,23697.91
+POL-10347,2024-12-22,33,male,35.75,2,no,southeast,Basic,3761.31
+POL-10308,2023-08-31,30,female,33.33,1,no,southeast,Standard,3702.76
+POL-10388,2024-06-29,50,male,25.36,2,no,northwest,Premium,19073.26
+POL-10004,2023-04-27,33,male,22.7,0,no,northwest,Premium,13176.67
+POL-11203,2024-12-15,22,male,32.11,0,no,northwest,Basic,2345.53
+POL-10943,2024-09-28,18,female,40.18,0,no,northeast,Standard,3036.38
+POL-11138,2023-02-06,26,female,22.23,0,no,NORTHWEST,Basic,3148.71
+POL-11051,2023-07-12,44,female,36.96,1,no,northwest,Standard,5336.15
+POL-10510,2022-09-17,57,female,28.7,0,NO,southwest,Basic,6196.45
+POL-10256,2022-06-08,55,female,25.36,3,no ,northeast,Basic,7208.12
+POL-11222,2023-08-30,40,male,24.97,2,No,southeast,Basic,4574.27
+POL-10704,2022-07-07,34,female,26.41,1,no,NoRTHWEST,Basic,4244.5
+POL-11316,2022-11-24,18,male,28.31,1,no,northeast,Standard,7450.32
+POL-10260,2023-10-07,19,male,,0, YES ,northwest,Premium,21533.2
+POL-10616,2023-12-02,47,female,36.63,1,yes,southeast,Premium,24668.39
+POL-10664,2022-08-10,18,male,33.66,0,no,southeast,Standard,2388.36
+POL-10868,2024-07-07,57,male,43.7,1,no,southwest,Premium,7943.6
+POL-10436,2022-05-16,60,male,33.11,3,no,southeast,Basic,7269.9
+POL-10201,2023-02-06,19,female,32.11,0,no,northwest,Basic,2517.14
+POL-11179,2022-10-12,23,female,34.86,0,no ,northeast,Standard,2977.55
+POL-10416,2024-01-13,43,female,35.64,1,no, SOUTHEAST ,Premium,6384.85
+POL-10145,2024-12-23,30,male,28.69,3,YeS,northwest,Standard,10881.73
+POL-10908,2022-07-09,44,female,32.34,1,no,southeast,Standard,5425.93
+POL-10346,2022-10-08,34,female,29.26,3,no,southeast,Basic,4109.45
+POL-10268,2023-01-16,59,female,32.4,3,no,northeast,Premium,10721.84
+POL-10854,2022-09-19,53,female,23.75,2,no,NoRTHEAST,Premium,8427.79
+POL-10491,2024-10-19,19,female,32.9,0,no,southwest,Standard,2517.68
+POL-10353,2022-11-24,30,female,27.7,0,no,SOUTHWEST,Standard,3309.75
+POL-10555,2024-12-14,25,female,41.32,0,no,northeast,Standard,10678.06
+POL-10752,2022-06-11,21,male,28.98,0,no,northwest,Standard,2790.71
+POL-10117,2022-02-10,58,male,49.06,0,no,  southeast  ,Standard,6906.21
+POL-10958,2023-11-27,24,male,26.79,1,no,northwest,Standard,7547.62
+POL-10303,2022-01-11,56,female,37.51,2,no,southeast,Basic,7359.41
+POL-10111,2022-10-31,54,male,33.63,1,no,northwest,Premium,7452.82
+POL-11317,2024-02-17,19,female,20.6,0,no ,southwest,Premium,3171.78
+POL-10672,2023-11-05,29,female,31.16,0,no,Northeast,Basic,3454.26
+POL-10192,2023-11-22,36,female,26.2,0,no,southwest,Standard,3984.16
+POL-11334,2024-06-03,50,male,30.97,3, NO ,Northwest,Premium,7718.89
+POL-11226,2024-11-28,33,female,39.82,1,no,southeast,Basic,3702.54
+POL-10853,2024-11-21,46,female,35.53,0,yes,northeast,Standard,21865.31
+POL-10673,2023-11-29,36,male,29.7,0,no, southeast,Standard,3812.59
+POL-10386,2022-05-15,19,male,34.4,0,NO,southwest,Basic,2116.35
+POL-10966,2023-10-07,35,male,27.1,1,no,  southwest  ,Premium,4410.97
+POL-10582,2024-07-02,19,male,30.59,0,no,northwest,Basic,2310.07
+POL-10910,2022-04-11,32,female,24.6,0, YES ,SOUTHWEST,Premium,11247.81
+POL-11292,2024-07-29,19,male,34.9,0,yes,southwest,Premium,21224.62
+POL-10867,2024-06-17,18,male,37.29,0,no,southeast,Standard,2253.81
+POL-10537,2023-05-15,33,female,38.9,3,no,Southwest,Basic,4031.95
+POL-10667,2023-07-06,49,male,28.7,1,no,southwest,Premium,6843.38
+POL-10756,2023-04-25,31,male,27.64,2,no,northeast,Basic,3551.04
+POL-11012,2024-05-26,43,male,20.13,2,  yes  ,southeast,Standard,10507.89
+POL-10481,2022-11-12,63,male,41.32,3,NO,northwest,Premium,11172.59
+POL-11230,2022-11-12,58,male,30.3,0,no, NORTHEAST ,Basic,7269.75
+POL-10798,2023-05-18,30,female,22.9,1, no,northeast,Basic,3435.81
+POL-11143,2024-10-17,52,female,24.86,0,no,southeast,Standard,14067.01
+POL-10440,2023-03-12,26,male,29.45,0,NO,northeast,Premium,3404.59
+POL-11153,2023-04-18,43,female,32.56,3,yes,southeast,Standard,20806.9
+POL-10077,2022-12-28,29,female,29.59,1,no ,SoUTHEAST,Standard,3506.37
+POL-10560,2024-07-21,19,male,,0,NO,northwest,Premium,2760.18
+POL-10342,2022-11-15,62,male,30.02,0,No,northwest,Standard,7669.09
+POL-10988,2022-12-13,45,female,27.64,1,no,northwest,Standard,15558.58
+POL-10776,2024-11-08,51,male,33.33,3,  no  ,southeast,Basic,6318.43
+POL-10309,2022-12-12,58,male,34.86,0, NO ,northeast,Standard,7277.24
+POL-11165,2023-07-21,41,female,28.31,1,no,northwest,Basic,4839.95
+POL-10969,2024-10-05,21,male,25.74,2,no,northeast,Premium,4078.88
+POL-10384,2022-09-22,35,female,43.34,2,no,SOUTHEAST,Basic,4206.98
+POL-10298,2023-04-27,47,male,25.41,1,yes,southeast,Premium,14057.11
+POL-10281,2022-10-30,40,female,28.12,1,yes ,NORTHEAST,Standard,13048.38
+POL-10395,2024-02-29,46,female,32.3,2,No,northeast,Standard,6612.7
+POL-11033,2024-03-11,30,female,27.93,0,no,northeast,Premium,4448.33
+POL-10356,2024-12-23,46,male,27.6,0,no,southwest,Premium,15594.91
+POL-10727,2024-03-01,41,male,28.4,1,no,northwest,Basic,4379.71
+POL-11123,2022-10-22,53,female,36.86,3,yes,northwest,Standard,25916.28
+POL-11187,2022-06-06,20,male,35.62,3,yes,northwest,Premium,23478.61
+POL-10905,2023-05-18,60,female,35.1,0, NO ,southwest,Premium,8541.84
+POL-10735,2022-08-17,59,female,32.1,3,no,  southwest  ,Standard,8993.16
+POL-10080,2024-01-05,41,female,32.97,0,no, northwest,Standard,4839.33
+POL-10568,2022-10-01,41,male,30.59,2,no,northwest,Basic,4789.3
+POL-10870,2022-02-14,25,female,24.3,3,no, southwest,Standard,3767.04
+POL-10419,2022-11-22,64,male,39.16,1,No,southeast,Premium,10391.06
+POL-11172,2023-11-23,43,female,26.7,2,yes, SOUTHWEST ,Basic,10432.21
+POL-10578,2023-07-29,31,female,38.1,1,yes,northeast,Premium,31670.57
+POL-11133,2024-05-20,57,male,40.28,0,no,northeast,Standard,11508.41
+POL-11116,2023-06-22,55,male,32.67,1,no, SOUTHEAST ,Basic,6119.04
+POL-10310,2022-04-29,41,female,33.06,2,no,northwest,Standard,5232.17
+POL-10071,2024-05-22,27,female,24.75,0,yes ,southeast,Standard,9267.88
+POL-10224,2022-08-10,19,male,34.8,0,yes,southwest,Standard,18017.85
+POL-10586,2024-10-10,33,female,28.27,1,no,southeast,Basic,3774.74
+POL-10411,2022-07-11,19,male,17.48,0,No,northwest,Basic,2330.68
+POL-10209,2022-10-16,63,female,31.8,0,no, SOUTHWEST ,Standard,7904.66
+POL-10181,2024-10-25,58,male,28.6,0,no,  northwest  ,Premium,8663.31
+POL-11014,2022-12-11,48,male,32.3,1,no,northwest,Standard,5904.71
+POL-10315,2022-09-25,27,female,31.4,0,yes,southwest,Standard,17239.34
+POL-11271,2023-02-09,26,male,33.92,1,no,northwest,Basic,3058.61
+POL-10112,2024-05-05,55,female,29.7,2,no, SOUTHWEST ,Standard,7032.76
+POL-11096,2022-03-29,18,female,31.35,4,no,northeast,Basic,3854.33
+POL-10797,2024-11-27,30,male,44.22,2,no,southeast,Standard,3906.77
+POL-11288,2022-09-15,36,female,25.9,1,no,southwest,Standard,4417.56
+POL-10492,2024-08-09,61,female,25.08,0,No,southeast,Basic,12833.72
+POL-11057,2023-05-08,48,female,28.9,0,no,southwest,Basic,5514.14
+POL-10512,2024-03-28,27,male,33.66,0,no,southeast,Standard,3022.57
+POL-10622,2023-06-08,37,male,34.1,4,  yes  ,southwest,Standard,20374.06
+POL-10175,2024-02-03,24,female,33.34,0,no,northwest,Basic,3067.04
+POL-10037,2024-07-29,62,female,32.97,3,no,northwest,Standard,9932.02
+POL-10389,2024-09-04,26,female,22.61,0,no,northwest,Basic,3227.58
+POL-10258,2022-04-24,38,female,40.15,0,no,southeast,Basic,3992.45
+POL-11189,2023-09-13,43,female,25.27,1,yes,northeast,Standard,12030.82
+POL-10092,2024-06-01,53,female,24.8,1,no, northwest,Standard,6627.89
+POL-11029,2023-09-12,54,male,31.6,0,NO,Southwest,Standard,6743.48
+POL-10007,2022-04-05,46,female,33.44,1,no,Southeast,Basic,5131.1
+POL-10088,2022-12-09,56,female,27.2,0,no,southwest,Standard,7570.6
+POL-10147,2022-02-08,46,male,30.5,3,yes,northwest ,Premium,25722.98
+POL-10183,2023-06-30,22,male,19.95,3,No,northeast,Basic,3580.63
+POL-10682,2022-05-31,19,male,20.3,0,no,southwest,Standard,2302.4
+POL-10475,2023-11-27,54,male,25.1,3,yes,southwest ,Premium,15398.78
+POL-10609,2024-11-25,28,male,26.98,2,no,northeast,Basic,3532.71
+POL-10788,2024-01-22,21,male,36.86,0,no ,northwest,Basic,2584.05
+POL-10848,2022-02-26,23,male,50.38,1,no,SoUTHEAST,Basic,2783.61
+POL-10104,2022-01-09,61,female,29.92,3,YES,southeast,Premium,19208.82
+POL-11110,2022-02-18,45,male,20.35,3, no,southeast,Basic,5046.72
+POL-11237,2022-01-06,63,female,21.66,0,no,  northeast  ,Standard,8456.28
+POL-10254,2022-12-28,27,male,30.3,3,no,southwest,Standard,3967.17
+POL-10793,2024-03-02,22,female,23.18,0,No,northeast,Standard,3245.92
+POL-10122,2024-01-03,18,male,23.75,0,no,northeast,Basic,2202.12
+POL-10929,2023-04-04,62,female,39.16,0,  no  ,southeast,Basic,7405.81
+POL-10206,2022-10-19,28,female,28.88,1,  no  ,northeast,Standard,4113.51
+POL-10124,2023-06-01,44,male,31.35,1,yes, northeast,Standard,19796.37
+POL-10926,2024-11-02,50,male,32.11,2, no,northeast,Premium,16216.17
+POL-10261,2024-05-19,58,female,25.2,0,  no  ,Southwest,Standard,7491.03
+POL-11058,2024-04-26,45,female,31.79,0,no,southeast,Standard,10196.15
+POL-10115,2023-07-09,52,male,32.2,3,no, NORTHEAST ,Standard,6767.64
+POL-10215,2024-03-18,45,female,30.9,2, no,southwest,Standard,5844.8
+POL-10914,2024-12-10,44,female,27.5,1,no,southwest,Basic,5307.57
+POL-10618,2022-10-20,49,male,25.6,2,yes,southwest,Standard,13135.12
+POL-10566,2022-09-17,19,female,30.5,0,no,northwest,Basic,2641.47
+POL-10902,2022-02-16,60,male,40.92,0,yes,southeast,Standard,26865.81
+POL-10596,2024-05-29,46,female,33.72,1,no ,northeast,Standard,5993.74
+POL-11276,2024-02-21,57,male,23.7,0,no,southwest ,Premium,7828.07
+POL-10081,2024-10-27,31,male,26.88,1,No,northeast,Standard,3836.7
+POL-10066,2022-12-24,19,female,28.9,0,no,southwest,Basic,2289.34
+POL-10712,2023-07-27,50,female,23.54,2, NO ,southeast,Standard,6132.27
+POL-10746,2023-02-04,50,female,30.12,1,no,northwest,Basic,6219.83
+POL-10760,2024-03-10,18,male,38.17,0,yes,southeast,Premium,21918.26
+POL-10317,2024-03-11,50,male,32.2,0,  no  ,northwest,Premium,6480.53
+POL-10826,2022-04-10,64,female,31.82,2,no,  northeast  ,Standard,9456.54
+POL-10348,2024-10-22,46,male,33.34,1,no,  northeast  ,Standard,5732.09
+POL-11308,2022-09-18,32,male,28.12,4, YES ,northwest,Standard,11703.67
+POL-10427,2024-08-05,38,female,27.26,1,no,northeast,Basic,4325.33
+POL-10711,2024-01-15,18,male,35.2,1,no,southeast,Basic,2552.15
+POL-10573,2022-11-06,30,female,43.12,2,no, SOUTHEAST ,Basic,3924.07
+POL-10497,2022-05-11,31,female,23.6,2,no, southwest,Premium,5044.65
+POL-10380,2022-10-15,62,male,31.46,1,no ,southeast,Premium,18297.71
+POL-10265,2024-12-20,53,female,38.06,3,No,southeast,Premium,13606.03
+POL-11099,2022-02-15,52,female,30.88,0,no,northeast,Basic,11901.69
+POL-10771,2023-12-16,61,male,36.1,3,No,southwest,Premium,17532.91
+POL-11274,2024-01-11,35,male,27.61,1,no,southeast,Basic,3767.42
+POL-10266,2023-09-29,46,male,42.35,3,yes,southeast,Premium,28667.38
+POL-10367,2023-05-30,56,female,32.3,3, no, northeast,Standard,7917.79
+POL-11115,2022-08-02,23,male,24.51,0,no,northeast,Basic,2583.9
+POL-10381,2022-01-06,27,female,17.95,2,yes,northeast,Basic,7512.8
+POL-10718,2023-06-24,60,male,24.32,1,no,northwest,Standard,7664.01
+POL-11219,2024-06-05,46,female,34.6,1,yes,southwest ,Standard,22871.17
+POL-10424,2023-09-29,25,male,30.59,0,No,northeast,Basic,2945.17
+POL-10417,2024-11-28,52,male,34.1,0,no,SOUTHEAST,Standard,5788.61
+POL-10937,2022-06-23,44,male,29.74,2,no,NORTHEAST,Standard,16299.62
+POL-10957,2023-03-16,54,male,30.8,1,yes,southeast ,Premium,25626.19
+POL-10692,2024-05-21,47,male,36.2,1,No,SoUTHWEST,Standard,5575.89
+POL-10008,2024-02-04,37,female,27.74,3,no,northwest,Premium,6005.95
+POL-10385,2022-02-04,44,male,22.14,2,no,northeast,Basic,5420.02
+POL-11018,2023-06-26,26,female,34.2,2,no, southwest,Standard,3603.76
+POL-10325,2024-12-04,29,male,27.2,0,no,southwest,Basic,2801.78
+POL-10332,2023-02-11,52,male,27.36,0,yes ,NORTHWEST,Basic,12289.83
+POL-11243,2024-11-21,22,female,21.28,3,no,northwest,Basic,3460.74
+POL-11062,2024-01-24,57,male,27.94,1,  no  ,southeast,Premium,8761.01
+POL-10392,2022-07-16,19,female,37.43,0,  no  ,northwest,Premium,3054.64
+POL-10249,2024-05-12,19,male,20.9,1,no,SOUTHWEST,Basic,2419.95
+POL-10679,2023-07-28,56,male,36.1,3, no,southwest,Standard,8030.48
+POL-11273,2024-10-17,43,male,25.52,5,no,southeast,Standard,8196.98
+POL-10875,2024-02-04,44,male,21.85,3,no, northeast,Basic,5105.85
+POL-10767,2023-11-03,47,male,32.3,1,no,southwest,Premium,6049.99
+POL-10378,2024-03-29,24,male,40.15,0,yes,Southeast,Standard,18644.51
+POL-10064,2024-11-26,28,female,25.94,1,No, NORTHWEST ,Basic,3601.65
+POL-10782,2023-11-30,18,male,41.14,0,no,southeast,Standard,2514.04
+POL-10591,2024-05-27,58,female,29.0,0,NO,southwest,Premium,8478.76
+POL-10628,2023-02-07,33,male,42.46,1,  no  ,southeast,Basic,6535.0
+POL-10719,2022-09-16,51,female,36.67,2,  no  ,northwest,Standard,7277.09
+POL-10635,2022-07-20,51,male,39.7,1,no,southwest,Basic,5913.21
+POL-10677,2023-09-29,55,female,40.81,3,no,southeast,Standard,7896.28
+POL-11330,2023-01-10,52,male,38.6,2,no ,southwest,Premium,7800.18
+POL-11217,2023-07-10,40,male,25.08,0,no,  southeast  ,Basic,4083.45
+POL-10516,2022-04-26,58,male,35.7,0, NO ,southwest,Basic,6390.92
+POL-11130,2023-12-13,19,female,18.6,0,NO,southwest,Standard,2774.22
+POL-10770,2023-02-17,38,female,19.48,2,no,northwest,Premium,6037.36
+POL-10217,2022-03-28,53,female,26.6,0,no ,northwest,Standard,6434.93
+POL-10345,2024-09-19,49,female,41.47,4,  no  ,southeast,Premium,8589.39
+POL-11132,2024-01-05,27,male,45.9,2,no,southwest,Standard,3731.14
+POL-11210,2024-11-21,59,male,37.1,1,no,southwest,Standard,7547.14
+POL-10002,2024-04-28,18,male,33.77,1,no,southeast,Basic,2233.99
+POL-10534,2022-11-09,37,male,36.19,0,no,southeast,Premium,12691.1
+POL-11148,2024-04-22,20,female,31.92,0,no,northwest,Standard,2740.65
+POL-10678,2022-04-03,60,male,31.35,3,yes,northwest,Standard,23120.22
+POL-10373,2023-03-26,42,female,33.16,1, NO ,northeast,Standard,5636.49
+POL-11193,2022-07-06,58,female,32.4,1,no,northeast,Premium,9896.09
+POL-10179,2024-09-14,46,female,28.9,2, NO ,southwest ,Standard,5716.5
+POL-11249,2022-12-23,18,female,39.82,0,no ,southeast,Standard,2710.0
+POL-10302,2024-06-24,53,female,22.61,3,yes,northeast,Standard,13955.02
+POL-11095,2022-12-27,50,female,33.7,4,NO,southwest,Basic,6184.49
+POL-10010,2022-04-14,60,female,25.84,0,no,northwest,Basic,13617.13
+POL-11173,2023-03-06,56,female,41.91,0, NO ,SoUTHEAST,Standard,7133.19
+POL-10485,2023-05-23,48,male,34.3,3,no,southwest,Basic,5661.18
+POL-10030,2023-05-01,31,male,36.3,2,yes,southwest,Premium,25097.56
+POL-10488,2023-08-05,19,male,28.7,0,no,southwest,Basic,2294.4
+POL-10420,2023-07-09,63,female,26.98,0,yes,northwest,Standard,14612.86
+POL-10245,2023-11-21,63,female,27.74,0,yes,northeast,Premium,19165.7
+POL-10015,2024-02-26,27,male,42.13,0,yes,southeast,Standard,19510.43
+POL-10216,2022-10-26,41,female,37.1,2,no,southwest,Basic,4740.16
+POL-11109,2024-10-28,26,male,30.0,1,NO, southwest,Basic,2935.48
+POL-10577,2024-10-11,22,male,26.84,0, no,southeast,Basic,2224.98
+POL-10952,2022-11-30,51,male,42.9,2,yes ,SoUTHEAST,Standard,23590.83
+POL-10656,2023-08-07,52,female,25.3,2,yes,southeast,Standard,13409.2
+POL-10330,2023-09-01,52,male,36.7,0,no,southwest,Premium,7537.17
+POL-10479,2023-12-29,21,male,36.85,0,no, southeast,Standard,2489.12
+POL-10507,2023-08-05,22,male,31.35,1,no,northwest,Standard,2870.77
+POL-10806,2024-05-06,45,female,35.82,0,no,northwest,Standard,5681.93
+POL-11254,2024-05-19,40,female,29.3,4,no,southwest,Standard,8765.27
+POL-10280,2022-04-01,51,female,21.56,1,no,Southeast,Premium,7976.29
+POL-11136,2022-03-05,50,female,28.12,3,no,NoRTHWEST,Standard,7686.23
+POL-11005,2022-05-21,47,male,19.19,1,no,northeast,Basic,5680.16
+POL-10033,2022-04-11,19,female,28.6,5,no,SOUTHWEST,Basic,3799.01
+POL-10700,2022-04-15,23,female,39.27,2,no,  southeast  ,Basic,3328.96
+POL-10818,2022-04-27,23,male,37.1,3,no,southwest,Premium,4367.86
+POL-11070,2022-01-12,54,female,31.9,1,no,southeast,Standard,6862.64
+POL-10559,2024-05-18,35,female,34.1,3,yes,  northwest  ,Standard,20642.96
+POL-10074,2022-05-23,58,male,32.01,1,No,southeast,Premium,8514.59
+POL-10828,2024-09-10,36,male,28.02,1,yes,northeast,Premium,13935.24
+POL-10394,2023-10-19,49,male,31.35,1,no,northeast,Basic,5720.27
+POL-10912,2022-07-21,18,male,31.73,0,yes,northeast,Premium,19149.32
+POL-10086,2024-02-07,45,male,22.9,2,yes ,northwest,Standard,12064.61
+POL-10593,2022-09-20,20,male,31.13,2,no ,southeast,Basic,2925.47
+POL-10876,2023-07-07,23,female,28.12,0,no,NORTHWEST,Standard,3115.82
+POL-10014,2024-04-14,56,female,39.82,0,no, SOUTHEAST ,Basic,6566.43
+POL-10370,2024-04-26,18,male,30.4,3,No,northeast,Basic,3310.17
+POL-11147,2023-08-06,60,male,32.8,0,yes,southwest,Standard,25415.74
+POL-10832,2022-09-21,36,female,25.84,0,no,northwest,Standard,4239.02
+POL-10300,2022-01-24,48,female,28.88,1,no,northwest,Standard,6261.44
+POL-10992,2023-08-25,38,female,27.84,2,no,northeast,Basic,5067.48
+POL-10446,2023-12-28,45,female,33.1,0,no,SoUTHWEST,Premium,6263.19
+POL-11075,2023-05-27,60,female,18.34,0,no,NoRTHEAST,Premium,8780.63
+POL-11242,2024-05-01,64,male,36.96,2,yes,SOUTHEAST,Basic,24436.11
+POL-10324,2024-09-30,57,male,40.94,0,no,northeast,Premium,8563.41
+POL-10041,2022-07-01,24,female,26.6,0,no ,northeast,Standard,3286.63
+POL-10032,2022-09-07,18,female,26.32,0,no,northeast,Basic,2611.3
+POL-10494,2023-10-24,61,male,43.4,0,no,southwest,Premium,8338.85
+POL-11232,2024-03-15,20,female,21.8,0,yes,Southwest,Standard,11214.35
+POL-11221,2023-12-14,30,female,21.94,1,no ,northeast,Basic,3479.65
+POL-10523,2022-07-30,51,female,33.92,0,no,northeast,Basic,6005.8
+POL-11136,2022-03-05,50,female,28.12,3,no,NoRTHWEST,Standard,7686.23
+POL-11246,2024-12-16,28,male,,5,no,southwest,Basic,3897.55
+POL-10487,2023-01-02,54,female,21.47,3,no,northwest,Basic,7484.08
+POL-11001,2024-06-04,30,male,22.99,2,yes,NORTHWEST,Premium,10927.9
+POL-11010,2023-07-25,51,male,27.74,1,no,NoRTHEAST,Premium,8109.22
+POL-10595,2022-12-18,41,male,40.26,0,no,southeast,Premium,5361.31
+POL-11139,2024-03-26,33,male,30.25,0,NO,southeast,Basic,3292.15
+POL-11145,2022-12-29,50,male,32.3,2, no,southwest,Basic,5871.46
+POL-10513,2024-07-10,51,male,,0,  no  ,northeast,Basic,5405.93
+POL-11052,2023-02-04,64,male,26.41,0,no,northeast,Basic,7481.73
+POL-10176,2023-05-22,63,female,37.7,0, YES , southwest,Basic,23940.93
+POL-10323,2023-11-05,34,male,30.8,0,yes,southwest,Premium,21654.45
+POL-10954,2023-04-14,44,male,30.2,2,yes, southwest,Premium,24719.53
+POL-10482,2024-06-28,49,male,37.51,2,no,southeast ,Basic,5288.46
+POL-11196,2023-11-26,19,female,27.93,3,no,northwest,Standard,11565.44
+POL-10208,2024-11-28,35,male,27.74,2,  yes  ,northeast,Standard,12674.67
+POL-10772,2024-12-17,53,female,26.7,2,no ,  southwest  ,Basic,6189.69
+POL-10903,2022-08-29,26,male,27.26,3,no ,northeast,Standard,4081.22
+POL-10855,2022-11-12,49,female,23.84,3,  yes  ,northeast,Premium,15439.22
+POL-10803,2023-07-20,21,male,22.3,1, NO ,southwest,Basic,2393.31
+POL-10360,2024-03-31,18,female,20.79,0,No, SOUTHEAST ,Standard,2474.22
+POL-11059,2023-04-11,24,female,39.49,0,no ,southeast,Premium,3409.8
+POL-10026,2023-12-07,59,female,27.72,3,no,southeast,Premium,9555.36
+POL-11040,2024-06-25,19,male,27.26,2,no,northwest,Premium,14396.06
+POL-10283,2024-01-06,30,male,27.64,1,no,northeast,Basic,3335.78
+POL-10238,2023-04-19,31,male,38.39,2,no,southeast,Standard,3870.38
+POL-10410,2022-01-16,32,male,30.03,1,No,southeast,Standard,3597.52
+POL-10815,2024-05-02,36,male,34.43,2, NO ,southeast,Basic,4148.0
+POL-11023,2024-08-09,47,male,36.08,1,yes,southeast,Premium,24875.27
+POL-10967,2023-10-22,51,male,24.8,2,yes,northwest,Standard,14220.95
+POL-10680,2024-10-22,49,female,23.18,2,no ,northwest,Standard,6396.27
+POL-11294,2022-01-05,46,male,25.74,3,no,northwest,Standard,6708.47
+POL-10906,2024-02-17,26,female,29.36,2,no,northeast,Basic,3610.92
+POL-10140,2023-04-24,22,female,36.0,0,No,southwest,Standard,2655.7
+POL-10651,2023-06-21,49,female,42.68,2,no,southeast,Premium,7558.44
+POL-10671,2024-11-09,30,male,31.57,3,no,southeast,Basic,3898.49
+POL-11225,2023-04-02,41,male,23.94,1,no,northeast,Basic,4298.45
+POL-10844,2022-02-09,57,female,29.81,0,yes, southeast,Premium,16937.81
+POL-10600,2023-12-06,52,female,37.52,2,no ,northwest,Standard,18193.0
+POL-10781,2024-08-20,30,male,24.4,3,yes,southwest ,Basic,9567.57
+POL-10363,2022-09-02,19,female,21.7,0,yes ,SoUTHWEST,Standard,8474.34
+POL-10681,2024-03-03,21,female,17.4,1,no,southwest,Basic,2811.89
+POL-10150,2022-03-05,19,male,28.4,1,no,southwest,Standard,2511.7
+POL-10878,2024-03-27,33,male,33.44,5,no,southeast,Basic,4529.24
+POL-10588,2022-04-19,34,female,30.21,1,YES,northwest,Premium,25465.14
+POL-10170,2022-01-25,27,male,18.9,3,no,northeast,Basic,3654.31
+POL-10576,2023-02-14,58,female,27.17,0,no,northwest,Standard,7147.77
+POL-10669,2024-10-04,62,male,32.02,0,yes, northeast,Premium,27306.33
+POL-10295,2023-08-21,25,male,26.8,3,no,SoUTHWEST,Basic,3443.19
+POL-10418,2022-05-14,36,female,22.6,2,yes,southwest,Premium,13132.18
+POL-11262,2024-10-10,28,male,37.1,1,no,southwest,Standard,3616.73
+POL-10904,2024-08-27,49,male,36.85,0,no,southeast,Standard,5886.8
+POL-10107,2024-05-05,19,female,28.4,1,  no  ,southwest,Premium,3417.75
+POL-10476,2024-05-10,61,male,28.31,1, YES ,northwest,Standard,14669.32
+POL-11188,2023-10-18,62,female,32.68,0,no,northwest,Basic,7780.79
+POL-10521,2023-01-28,50,female,27.36,0,no,NORTHEAST,Premium,17277.77
+POL-10757,2024-03-19,39,female,22.8,3,No,northeast,Basic,4920.42
+POL-10562,2022-02-17,54,female,32.68,0,No,northeast,Basic,6496.35
+POL-10496,2023-03-29,20,male,27.93,0,no,northeast,Basic,2647.77
+POL-11335,2023-08-08,18,female,31.92,0,no,northeast,Standard,3006.06
+POL-11063,2022-06-07,59,male,41.14,1,yes,southeast,Basic,22587.33
+POL-11124,2022-09-25,27,female,32.4,1,no,NoRTHEAST,Basic,9671.68
+POL-11090,2022-06-05,56,male,22.1,0,no,southwest,Premium,7381.6
+POL-11032,2022-07-09,55,female,35.2,0, yes,southeast,Premium,25248.77
+POL-11239,2022-11-23,37,male,22.7,3,no,northeast,Basic,4679.46
+POL-10365,2022-05-08,21,female,21.89,2,no,southeast ,Premium,3719.69
+POL-10742,2024-04-15,27,male,29.15,0,YES,southeast ,Premium,12136.29
+POL-10439,2022-03-30,52,female,46.75,5,no,  southeast  ,Standard,7934.24
+POL-10422,2024-01-31,61,male,35.86,0,yes,southeast,Standard,24676.55
+POL-11094,2023-03-07,22,female,30.4,0,yes,northwest,Standard,19386.33
+POL-10953,2023-11-05,30,female,28.4,1,no,northwest,Standard,4236.24
+POL-11283,2023-03-08,18,female,21.66,0,yes,northeast ,Basic,7707.41
+POL-10135,2024-05-21,20,female,28.78,0,no,northeast,Standard,2948.16
+POL-10785,2023-06-09,31,female,29.26,1,No,SoUTHEAST,Premium,4167.52
+POL-10463,2024-03-31,62,female,38.1,2,no,northeast,Standard,8875.27
+POL-10839,2022-01-16,35,female,23.46,2,No,Northeast,Standard,4941.57
+POL-10070,2023-05-30,28,male,23.98,3,yes,SoUTHEAST,Standard,11061.97
+POL-11312,2023-01-17,33,female,26.7,0,no, northwest,Premium,4288.83
+POL-10636,2024-01-22,64,male,38.19,0,no,northeast,Premium,10144.92
+POL-10448,2024-11-13,56,female,25.65,0,No,northwest,Basic,6699.25
+POL-11092,2023-05-07,55,female,29.83,0,no,northeast,Standard,6937.71
+POL-11195,2023-07-31,31,female,21.76,0,NO,NoRTHWEST,Standard,4040.33
+POL-10720,2023-10-20,58,female,33.44,0,no,northwest,Premium,9223.72
+POL-10581,2022-04-13,59,male,25.46,1,no,northeast ,Premium,8706.94
+POL-10250,2022-02-15,29,male,28.98,1, NO ,northeast ,Basic,3586.19
+POL-10626,2022-09-12,29,female,26.03,0,  no  ,northwest,Basic,3434.81
+POL-10535,2023-09-25,64,male,40.48,0,,southeast,Standard,8353.86
+POL-10940,2023-07-12,53,male,29.48,0,no,southeast,Basic,5558.0
+POL-10884,2022-06-20,51,female,37.05,3,yes ,Northeast,Standard,22645.06
+POL-10858,2022-03-04,25,male,24.13,0, YES ,NORTHWEST,Standard,9264.67
+POL-11327,2024-01-15,42,female,32.87,0,no, northeast,Standard,4970.57
+POL-10949,2024-11-04,42,male,31.26,0,no,northwest,Standard,4725.19
+POL-10946,2022-05-11,56,female,35.8,1,no,southwest,Premium,8034.53
+POL-11319,2023-05-08,35,male,,4,no,,Standard,11777.72
+POL-11126,2024-07-13,63,female,25.08,0,No,northwest,Premium,9299.8
+POL-10978,2023-09-20,26,male,29.15,1,no,southeast,Basic,2674.64
+POL-10337,2024-11-21,60,male,25.74,0,no,southeast,Standard,7369.75
+POL-11224,2023-12-18,20,female,24.42,0,yes,southeast,Premium,16331.34
+POL-10198,2022-05-10,45,female,28.6,2,No,southeast,Premium,6579.81
+POL-10213,2024-05-14,24,male,28.5,2,no,northwest,Standard,3394.4
+POL-11166,2022-04-26,35,female,26.12,0,no,northeast,Basic,4009.28
+POL-11081,2024-10-05,18,male,21.78,2,no,southeast,Standard,7448.65
+POL-10647,2023-05-20,39,male,26.22,1,no,NORTHWEST,Standard,4924.78
+POL-10097,2022-09-20,54,female,30.8,3,no, SOUTHWEST ,Basic,7328.31
+POL-11333,2023-04-11,52,female,44.7,3,no,southwest,Standard,7301.79
+POL-10301,2023-02-03,36,male,27.55,3,no,Northeast,Basic,4484.64
+POL-10095,2024-09-11,64,female,31.3,2,yes,southwest,Basic,20747.04
+POL-10747,2023-08-07,34,male,27.0,2,  no  ,southwest,Premium,7975.85
+POL-10916,2023-05-18,24,female,33.99,0,no,southeast,Standard,2825.2
+POL-10829,2024-08-04,41,male,30.78,3,YeS,Northeast,Premium,24475.88
+POL-10236,2024-02-28,40,female,22.22,2,yes,southeast,Premium,12534.63
+POL-10674,2022-04-15,,female,31.02,0, NO ,southeast,Standard,4998.3
+POL-10234,2024-04-11,59,male,27.5,1,No,southwest,Basic,6722.39
+POL-11100,2023-04-21,25,female,33.99,1,no,southeast,Basic,2932.84
+POL-10159,2023-07-08,30,male,35.53,0,yes,southeast,Standard,18818.26
+POL-11190,2022-01-09,23,female,28.0,0, no,southwest,Standard,8172.11
+POL-10142,2022-08-24,26,male,32.49,1,no,northeast,Basic,3263.09
+POL-11182,2024-10-13,24,female,29.92,0,  no  ,northwest,Basic,2688.75
+POL-10901,2022-01-05,49,male,22.52,0,no,northeast,Standard,5548.03
+POL-10619,2022-03-09,19,female,33.11,0,YES,southeast,Standard,18103.81
+POL-11097,2024-07-04,51,female,34.96,2,YES,northeast,Basic,21777.45
+POL-11234,2024-04-01,58,male,23.3,0,no,southwest,Premium,8863.69
+POL-10859,2024-01-04,25,female,32.23,1,no,southeast ,Standard,9910.11
+POL-10320,2024-04-22,32,male,37.34,1,no,northeast,Basic,3467.07
+POL-11174,2022-07-14,38,male,29.26,2,no,northwest,Basic,4718.13
+POL-10048,2024-09-05,28,female,34.77,0,No,northwest,Standard,3408.5
+POL-10430,2024-02-24,27,female,30.4,3,No,  northwest  ,Premium,12624.57
+POL-10103,2024-06-01,18,female,30.12,0,no, NORTHEAST ,Standard,11395.76
+POL-10773,2022-01-06,44,female,36.48,0,no,northeast ,Basic,6731.18
+POL-10316,2023-12-24,52,male,33.25,0,no,northeast,Basic,5730.16
+POL-10745,2024-05-21,50,male,26.41,0, NO , NORTHWEST ,Premium,7191.46
+POL-10536,2022-06-18,38,male,28.02,1,no, northeast,Basic,4132.24
+POL-10499,2024-10-12,44,female,23.98,2,no,southeast,Standard,5331.01
+POL-10191,2024-01-20,61,male,31.57,0,no,Southeast,Standard,7842.98
+POL-10504,2024-08-08,19,male,30.25,0,yes,southeast,Standard,17318.94
+POL-10089,2024-04-21,46,female,27.74,0,no,northwest,Premium,6337.06
+POL-10242,2023-10-03,33,female,22.14,1,no,northeast,Standard,4291.75
+POL-10977,2022-04-15,48,male,40.15,0,no,southeast,Standard,5640.28
+POL-10753,2022-04-05,64,male,37.9,0,no,northwest,Standard,8655.67
+POL-10338,2022-12-14,62,male,27.55,1,no,  northwest  ,Premium,10113.12
+POL-10801,2022-01-14,42,female,26.18,1,no,southeast,Basic,4836.59
+POL-10466,2024-11-24,30,female,28.38,1, YES ,,Premium,13305.13
+POL-11068,2023-12-04,39,male,42.66,0,no,northeast,Premium,5558.02
+POL-11042,2024-07-27,18,male,,0,no,northeast,Standard,2793.64
+POL-10882,2024-07-21,23,male,27.36,1,NO,northwest,Basic,2647.84
+POL-11098,2024-04-07,22,male,33.77,0,no,southeast,Premium,3061.92
+POL-11106,2022-07-18,54,female,31.24,0,no,SoUTHEAST,Standard,6991.17
+POL-10314,2022-11-05,49,male,35.86,0,No,southeast,Standard,5273.46
+POL-10432,2024-03-20,29,female,20.24,2,no,northwest,Basic,3701.95
+POL-10972,2023-04-04,34,female,23.56,0,no,northeast,Standard,4341.45
+POL-10995,2023-08-04,27,female,20.05,3,yes,  northwest  ,Basic,8844.84
+POL-10974,2023-06-04,19,female,40.5,0, NO ,Southwest,Standard,2692.55
+POL-10018,2022-05-21,23,male,23.84,0,no,northeast,Basic,2636.26
+POL-11162,2023-07-01,34,male,42.13,2,no ,southeast,Standard,3971.07
+POL-10502,2023-12-16,43,male,26.03,0, NO ,northeast,Basic,4597.46
+POL-11223,2024-11-19,50,male,25.3,0, NO ,southeast,Standard,5837.04
+POL-10587,2024-01-26,21,male,20.24,3,no,Northeast,Premium,3948.91
+POL-10754,2024-10-22,58,female,22.77,0,No,southeast,Standard,7663.08
+POL-10962,2023-03-25,29,female,25.9,0,No,southwest,Standard,3449.86
+POL-10603,2024-03-20,56,female,25.3,0,no,southwest,Standard,6944.52
+POL-10403,2022-12-18,64,female,32.97,0,no,northwest,Standard,9464.29
+POL-10344,2023-07-19,63,male,36.76,0,no,northeast,Standard,7907.04
+POL-11142,2023-01-06,41,female,32.6,3,no,southwest,Basic,5346.33
+POL-10116,2023-09-16,60,male,28.6,0,no,northeast,Premium,18110.75
+POL-10098,2024-01-19,55,male,38.28,0,no,southeast,Basic,6140.67
+POL-10898,2022-03-01,19,male,25.56,1,no,northwest,Basic,2529.82
+POL-10823,2022-05-30,18,female,31.13,0,no, SOUTHEAST ,Standard,2676.01
+POL-10817,2022-02-17,24,female,24.22,0,no,northwest,Basic,3055.8
+POL-11309,2023-03-31,25,female,30.2,0,yes,southwest,Premium,19333.24
+POL-11154,2024-09-23,35,female,35.82,1, no,northwest,Standard,4850.03
+POL-10888,2022-07-31,36,female,30.02,0,no,northwest,Premium,5368.06
+POL-10627,2023-01-06,36,male,28.88,3,no,,Basic,4629.84
+POL-10120,2022-05-06,37,female,23.37,2,, northwest,Standard,4880.45
+POL-10893,2023-07-27,54,male,24.04,0,no,NoRTHEAST,Standard,6716.01
+POL-11029,2023-09-12,54,male,31.6,0,NO,Southwest,Standard,6743.48
+POL-11128,2023-11-30,35,female,35.86,2,no,southeast,Standard,4764.51
+POL-10412,2022-09-09,44,female,20.24,1,yes,Northeast,Basic,9386.88
+POL-10057,2023-08-23,58,female,31.82,2, no,northeast ,Basic,7007.33
+POL-10551,2024-05-30,63,male,30.8,0,No,southwest,Basic,7123.21

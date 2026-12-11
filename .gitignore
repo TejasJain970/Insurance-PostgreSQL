@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# Local SQLite / database files
+*.db
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
